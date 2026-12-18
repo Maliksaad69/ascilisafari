@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { buildWhatsAppUrl } from '../data/shared';
+import { ArrowRightIcon, CloseIcon } from './Icons';
 
 interface LayoutProps {
   children: ReactNode;
@@ -36,7 +37,7 @@ export function Layout({ children, isHub = false, campaignLabel }: LayoutProps) 
       <div className="topline">
         <div className="wrap">
           <span>Local safari team based in Arusha, Tanzania</span>
-          <span>Personal safari planning · Tanzania destinations</span>
+          <span>Personal safari planning across Tanzania</span>
         </div>
       </div>
 
@@ -44,24 +45,25 @@ export function Layout({ children, isHub = false, campaignLabel }: LayoutProps) 
         <div className="wrap nav">
           <Link className="brand" to="/" onClick={() => setMenuOpen(false)}>
             <span className="brand-mark">A</span>
-            <span>
-              ASILI<small>TANZANIA SAFARIS</small>
+            <span className="brand-text">
+              <span className="brand-name">ASILI</span>
+              <span className="brand-sub">Tanzania Safaris</span>
             </span>
           </Link>
 
           <nav className="navlinks" aria-label="Primary navigation">
-            {!isHub && <Link to="/">All Safaris</Link>}
+            {!isHub && <Link to="/">All safaris</Link>}
             <a href="#destinations">Destinations</a>
-            <a href="#packages">Safari packages</a>
+            <a href="#packages">Packages</a>
             <a href="#why-asili">Why ASILI</a>
             <a className="navbtn" href="#enquiry">
-              PLAN YOUR SAFARI
+              Plan your safari
             </a>
           </nav>
 
           <div className="nav-mobile-actions">
             <a className="navbtn" href="#enquiry">
-              PLAN SAFARI
+              Plan safari
             </a>
             <button
               type="button"
@@ -84,18 +86,18 @@ export function Layout({ children, isHub = false, campaignLabel }: LayoutProps) 
             aria-label="Close navigation menu"
             onClick={() => setMenuOpen(false)}
           >
-            ×
+            <CloseIcon />
           </button>
           {!isHub && (
             <Link to="/" onClick={() => setMenuOpen(false)}>
-              All Safaris
+              All safaris
             </Link>
           )}
           <a href="#destinations" onClick={() => setMenuOpen(false)}>
             Destinations
           </a>
           <a href="#packages" onClick={() => setMenuOpen(false)}>
-            Safari packages
+            Packages
           </a>
           <a href="#why-asili" onClick={() => setMenuOpen(false)}>
             Why ASILI
@@ -105,7 +107,8 @@ export function Layout({ children, isHub = false, campaignLabel }: LayoutProps) 
             href="#enquiry"
             onClick={() => setMenuOpen(false)}
           >
-            PLAN YOUR SAFARI →
+            Plan your safari
+            <ArrowRightIcon />
           </a>
         </div>
       )}
@@ -115,7 +118,7 @@ export function Layout({ children, isHub = false, campaignLabel }: LayoutProps) 
       <footer>
         <div className="wrap footer-row">
           <div>
-            <strong>ASILI TANZANIA SAFARIS</strong>
+            <strong>ASILI Tanzania Safaris</strong>
             <p>Local knowledge. Meaningful Tanzania journeys.</p>
           </div>
           <div>Arusha, Tanzania · © {year} ASILI</div>

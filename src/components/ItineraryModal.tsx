@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import type { PackageCard } from '../types/campaign';
+import { CloseIcon } from './Icons';
 
 interface ItineraryModalProps {
   pkg: PackageCard | null;
@@ -34,25 +35,25 @@ export function ItineraryModal({ pkg, onClose, onEnquire }: ItineraryModalProps)
             onClick={onClose}
             aria-label="Close itinerary"
           >
-            ×
+            <CloseIcon />
           </button>
           <div className="modal-header-overlay">
-            <div className="category" style={{ color: '#efc27d' }}>
+            <div className="category" style={{ color: '#f0c27d' }}>
               {pkg.category}
             </div>
-            <h3 style={{ font: '500 22px Georgia, serif', margin: '4px 0 0' }}>
+            <h3 style={{ font: '500 22px/1.2 var(--font-display)', margin: '4px 0 0' }}>
               {pkg.title}
             </h3>
           </div>
         </div>
 
         <div className="modal-body">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+          <div className="price-row">
             <div className="price">{pkg.price}</div>
             <div className="per">{pkg.per}</div>
           </div>
 
-          <div className="route" style={{ marginTop: 18 }}>
+          <div className="route" style={{ marginTop: 16 }}>
             {pkg.route.map((stop, idx) => (
               <div className="route-row" key={idx}>
                 <small>{stop.label}</small>
@@ -76,15 +77,10 @@ export function ItineraryModal({ pkg, onClose, onEnquire }: ItineraryModalProps)
                 onClose();
               }}
             >
-              REQUEST THIS ITINERARY
+              Request this itinerary
             </button>
-            <button
-              type="button"
-              className="btn"
-              style={{ background: 'var(--sand)', color: 'var(--forest)' }}
-              onClick={onClose}
-            >
-              CLOSE
+            <button type="button" className="btn btn-soft" onClick={onClose}>
+              Close
             </button>
           </div>
         </div>

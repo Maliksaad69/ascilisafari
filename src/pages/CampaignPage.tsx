@@ -1,13 +1,24 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import { EnquiryForm } from '../components/EnquiryForm';
+import {
+  ArrowRightIcon,
+  CheckIcon,
+  CompassIcon,
+  MapPinIcon,
+  MinusIcon,
+  PlusIcon,
+  ShieldCheckIcon,
+} from '../components/Icons';
 import { ItineraryModal } from '../components/ItineraryModal';
 import { Layout } from '../components/Layout';
-import { CAMPAIGN_BY_SLUG } from '../data/campaigns';
+import { CAMPAIGNS, CAMPAIGN_BY_SLUG } from '../data/campaigns';
 import { FAQ_ITEMS, PLANNING_STEPS, TRUST_ITEMS } from '../data/shared';
 import type { PackageCard } from '../types/campaign';
 
 type SortOption = 'featured' | 'price-asc' | 'price-desc';
+
+const TRUST_ICONS = [MapPinIcon, CompassIcon, ShieldCheckIcon];
 
 function parsePrice(price: string): number {
   return Number(price.replace(/[^0-9.]/g, '')) || 0;
@@ -63,6 +74,11 @@ export function CampaignPage() {
     return cards;
   }, [data, sortBy]);
 
+  const relatedCampaigns = useMemo(() => {
+    if (!data) return [];
+    return CAMPAIGNS.filter((c) => c.slug !== data.slug).slice(0, 6);
+  }, [data]);
+
   if (!data) {
     return <Navigate to="/" replace />;
   }
@@ -82,7 +98,7 @@ export function CampaignPage() {
       <section
         className="hero"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(9, 29, 22, 0.82) 0%, rgba(9, 29, 22, 0.58) 48%, rgba(9, 29, 22, 0.12) 100%), url('${data.heroBg}')`,
+          backgroundImage: `linear-gradient(90deg, rgba(10, 28, 22, 0.86) 0%, rgba(10, 28, 22, 0.6) 50%, rgba(10, 28, 22, 0.16) 100%), url('${data.heroBg}')`,
         }}
       >
         <div className="wrap hero-content">
@@ -90,10 +106,20 @@ export function CampaignPage() {
           <h1 dangerouslySetInnerHTML={{ __html: data.heroH1Html }} />
           <p>{data.heroP}</p>
 
+          <div className="hero-actions">
+            <a className="btn" href="#enquiry">
+              Request a proposal
+              <ArrowRightIcon />
+            </a>
+            <a className="btn btn-light" href="#packages">
+              View packages
+            </a>
+          </div>
+
           <div className="hero-signature">
             {data.heroSignature.map((sig, idx) => (
               <span key={sig} style={{ display: 'inline-flex', alignItems: 'center', gap: 12 }}>
-                {idx > 0 && <i />}
+                {idx > 0 && <span className="hero-signature-dot" aria-hidden="true" />}
                 <span>{sig}</span>
               </span>
             ))}
@@ -101,7 +127,10 @@ export function CampaignPage() {
 
           <div className="hero-points">
             {data.heroPoints.map((pt) => (
-              <span key={pt}>{pt}</span>
+              <span className="hero-point" key={pt}>
+                <CheckIcon />
+                {pt}
+              </span>
             ))}
           </div>
         </div>
@@ -109,15 +138,20 @@ export function CampaignPage() {
 
       <div className="wrap trust-wrap">
         <div className="trust">
-          {TRUST_ITEMS.map((item) => (
-            <div className="trust-item" key={item.title}>
-              <span className="trust-icon">{item.icon}</span>
-              <div>
-                <strong>{item.title}</strong>
-                <small>{item.subtitle}</small>
+          {TRUST_ITEMS.map((item, idx) => {
+            const Icon = TRUST_ICONS[idx] ?? ShieldCheckIcon;
+            return (
+              <div className="trust-item" key={item.title}>
+                <span className="trust-icon">
+                  <Icon />
+                </span>
+                <div>
+                  <strong>{item.title}</strong>
+                  <small>{item.subtitle}</small>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
 
@@ -140,7 +174,10 @@ export function CampaignPage() {
                 <div className="dest-copy">
                   <small>{dest.small}</small>
                   <h3>{dest.title}</h3>
-                  <span className="dest-action-hint">Tap to enquire →</span>
+                  <span className="dest-action-hint">
+                    Enquire about {dest.title}
+                    <ArrowRightIcon width={13} height={13} />
+                  </span>
                 </div>
               </button>
             ))}
@@ -168,7 +205,8 @@ export function CampaignPage() {
                 <option value="price-desc">Price: High to Low</option>
               </select>
               <a className="text-link" href="#enquiry">
-                ASK ABOUT MORE TOURS »
+                Ask about custom tours
+                <ArrowRightIcon width={14} height={14} />
               </a>
             </div>
           </div>
@@ -182,8 +220,10 @@ export function CampaignPage() {
                 </div>
                 <div className="card-body">
                   <div className="category">{card.category}</div>
-                  <div className="price">{card.price}</div>
-                  <div className="per">{card.per}</div>
+                  <div className="price-row">
+                    <div className="price">{card.price}</div>
+                    <div className="per">per person · USD</div>
+                  </div>
                   <div className="route">
                     {card.route.map((r, idx) => (
                       <div className="route-row" key={idx}>
@@ -198,14 +238,14 @@ export function CampaignPage() {
                       className="btn btn-green"
                       onClick={() => setActivePackage(card)}
                     >
-                      VIEW ITINERARY
+                      View itinerary
                     </button>
                     <button
                       type="button"
                       className="btn"
                       onClick={() => handleEnquirePackage(card.title)}
                     >
-                      ENQUIRE NOW
+                      Enquire now
                     </button>
                   </div>
                 </div>
@@ -244,7 +284,7 @@ export function CampaignPage() {
         <div className="wrap">
           <div className="section-head">
             <div className="kicker">Simple planning</div>
-            <h2>From your first idea to your Tanzania adventure.</h2>
+            <h2>From your first idea to your Tanzania adventure</h2>
             <p>
               We make it easy to start planning. Send us a few details and we’ll take it from
               there.
@@ -262,6 +302,27 @@ export function CampaignPage() {
         </div>
       </section>
 
+      <section className="related-strip">
+        <div className="wrap">
+          <div className="kicker">More ways to explore</div>
+          <h2 style={{ marginBottom: 8 }}>Explore other Tanzania experiences</h2>
+          <p style={{ color: 'var(--ink-2)', fontSize: 15, margin: 0 }}>
+            Compare other safari styles, Kilimanjaro climbs, or Zanzibar beach extensions.
+          </p>
+          <div className="related-links">
+            {relatedCampaigns.map((rel) => (
+              <Link className="related-link" to={`/${rel.slug}`} key={rel.slug}>
+                {rel.shortLabel}
+                <ArrowRightIcon width={14} height={14} />
+              </Link>
+            ))}
+            <Link className="related-link" to="/" style={{ fontWeight: 600 }}>
+              View all {CAMPAIGNS.length} experiences
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section>
         <div className="wrap faq-grid">
           <div>
@@ -269,7 +330,7 @@ export function CampaignPage() {
             <h2>Questions before you travel?</h2>
             <p>Still deciding? Send us your questions and we’ll help you understand the options.</p>
             <a className="btn btn-green" href="#enquiry">
-              ASK ASILI
+              Ask ASILI
             </a>
           </div>
           <div>
@@ -285,7 +346,7 @@ export function CampaignPage() {
                   >
                     <span>{faq.question}</span>
                     <span className="faq-icon" aria-hidden="true">
-                      {isOpen ? '−' : '+'}
+                      {isOpen ? <MinusIcon /> : <PlusIcon />}
                     </span>
                   </button>
                   {isOpen && <div className="faq-panel">{faq.answer}</div>}
@@ -304,7 +365,10 @@ export function CampaignPage() {
             <p>{data.enquirySection.sub}</p>
             <div className="enquiry-points">
               {data.enquirySection.points.map((pt) => (
-                <span key={pt}>{pt}</span>
+                <span className="enquiry-point" key={pt}>
+                  <CheckIcon />
+                  {pt}
+                </span>
               ))}
             </div>
           </div>

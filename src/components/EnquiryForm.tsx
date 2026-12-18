@@ -4,6 +4,7 @@ import {
   TRAVELLER_OPTIONS,
   buildWhatsAppUrl,
 } from '../data/shared';
+import { ArrowRightIcon } from './Icons';
 
 interface EnquiryFormProps {
   defaultInterest?: string;
@@ -69,13 +70,13 @@ export function EnquiryForm({
   return (
     <div className="form-card" id="safariForm">
       <h3>Plan your Tanzania safari</h3>
-      <p>Just a few details. Our team will contact you.</p>
+      <p>Share a few details and our Arusha team will prepare a tailored proposal.</p>
 
       {submitted ? (
         <div className="form-summary-card">
           <h4>Enquiry ready for our Arusha team</h4>
           <p className="form-note success" style={{ textAlign: 'left', margin: 0 }}>
-            Thanks, {name}! Review your trip summary below and send it directly via WhatsApp,
+            Thanks, {name}. Review your trip summary below and send it directly via WhatsApp,
             or edit your details.
           </p>
 
@@ -111,15 +112,15 @@ export function EnquiryForm({
               target="_blank"
               rel="noopener noreferrer"
             >
-              SEND VIA WHATSAPP →
+              Send via WhatsApp
+              <ArrowRightIcon />
             </a>
             <button
               type="button"
-              className="btn"
-              style={{ background: 'var(--sand)', color: 'var(--forest)' }}
+              className="btn btn-soft"
               onClick={() => setSubmitted(false)}
             >
-              EDIT DETAILS
+              Edit details
             </button>
           </div>
         </div>
@@ -204,7 +205,7 @@ export function EnquiryForm({
               <textarea
                 id="notes"
                 name="notes"
-                placeholder="Tell us about preferred parks, lodges, or special occasions..."
+                placeholder="Tell us about preferred parks, lodges, or special occasions"
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
               />
@@ -212,7 +213,8 @@ export function EnquiryForm({
           </div>
 
           <button className="btn btn-green" type="submit">
-            REQUEST MY SAFARI →
+            Request my safari proposal
+            <ArrowRightIcon />
           </button>
 
           <a
@@ -225,8 +227,7 @@ export function EnquiryForm({
           </a>
 
           <p className="form-note" id="formNote">
-            We’ll use your details only to respond to your safari enquiry. Connect this form
-            to your email or CRM before publishing.
+            We use your details only to respond to your safari enquiry.
           </p>
         </form>
       )}

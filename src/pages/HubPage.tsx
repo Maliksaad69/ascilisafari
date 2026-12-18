@@ -1,6 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EnquiryForm } from '../components/EnquiryForm';
+import {
+  ArrowRightIcon,
+  CheckIcon,
+  CloseIcon,
+  CompassIcon,
+  MapPinIcon,
+  ShieldCheckIcon,
+} from '../components/Icons';
 import { Layout } from '../components/Layout';
 import { CAMPAIGNS } from '../data/campaigns';
 import { PLANNING_STEPS, TRUST_ITEMS } from '../data/shared';
@@ -14,6 +22,8 @@ const CATEGORIES: Array<'All' | HubCategory> = [
   'Kilimanjaro & Zanzibar',
 ];
 
+const TRUST_ICONS = [MapPinIcon, CompassIcon, ShieldCheckIcon];
+
 function parsePrice(price: string): number {
   return Number(price.replace(/[^0-9.]/g, '')) || 0;
 }
@@ -24,7 +34,7 @@ export function HubPage() {
   const [selectedDestination, setSelectedDestination] = useState<string | null>(null);
 
   useEffect(() => {
-    document.title = 'ASILI Tanzania Safaris | Safari, Kilimanjaro & Zanzibar Experiences';
+    document.title = 'ASILI Tanzania Safaris | Tailor-Made Safaris, Kilimanjaro & Zanzibar';
     document.body.setAttribute('data-campaign-page', 'hub');
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
@@ -62,58 +72,71 @@ export function HubPage() {
         className="hero"
         style={{
           backgroundImage:
-            "linear-gradient(90deg, rgba(9, 29, 22, 0.84) 0%, rgba(9, 29, 22, 0.58) 50%, rgba(9, 29, 22, 0.16) 100%), url('https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88')",
+            "linear-gradient(90deg, rgba(10, 28, 22, 0.88) 0%, rgba(10, 28, 22, 0.62) 52%, rgba(10, 28, 22, 0.2) 100%), url('https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88')",
         }}
       >
         <div className="wrap hero-content">
-          <div className="eyebrow">Arusha, Tanzania · Centralized Safari Hub</div>
-          <h1>
-            Tanzania journeys, <em>crafted locally.</em>
-          </h1>
+          <div className="eyebrow">Arusha, Tanzania</div>
+          <h1>Tanzania journeys, crafted locally</h1>
           <p>
-            Browse all {CAMPAIGNS.length} specialized ASILI experiences—from budget & mid-range
+            Browse all {CAMPAIGNS.length} specialized ASILI experiences—from budget and mid-range
             wildlife safaris to Great Migration expeditions, Mount Kilimanjaro climbs, and
             Zanzibar beach escapes.
           </p>
 
-          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+          <div className="hero-actions">
             <a className="btn" href="#packages">
-              EXPLORE ALL {CAMPAIGNS.length} EXPERIENCES
+              Explore all {CAMPAIGNS.length} experiences
+              <ArrowRightIcon />
             </a>
             <a className="btn btn-light" href="#enquiry">
-              REQUEST CUSTOM PROPOSAL
+              Request custom proposal
             </a>
           </div>
 
           <div className="hero-signature">
-            <span>SERENGETI</span>
-            <i />
-            <span>NGORONGORO</span>
-            <i />
-            <span>KILIMANJARO</span>
-            <i />
-            <span>ZANZIBAR</span>
+            <span>Serengeti</span>
+            <span className="hero-signature-dot" aria-hidden="true" />
+            <span>Ngorongoro</span>
+            <span className="hero-signature-dot" aria-hidden="true" />
+            <span>Kilimanjaro</span>
+            <span className="hero-signature-dot" aria-hidden="true" />
+            <span>Zanzibar</span>
           </div>
 
           <div className="hero-points">
-            <span>Local Arusha-based team</span>
-            <span>Tailor-made itineraries</span>
-            <span>Safari, mountain & beach</span>
+            <span className="hero-point">
+              <CheckIcon />
+              Local Arusha-based team
+            </span>
+            <span className="hero-point">
+              <CheckIcon />
+              Tailor-made itineraries
+            </span>
+            <span className="hero-point">
+              <CheckIcon />
+              Safari, mountain &amp; beach
+            </span>
           </div>
         </div>
       </section>
 
       <div className="wrap trust-wrap">
         <div className="trust">
-          {TRUST_ITEMS.map((item) => (
-            <div className="trust-item" key={item.title}>
-              <span className="trust-icon">{item.icon}</span>
-              <div>
-                <strong>{item.title}</strong>
-                <small>{item.subtitle}</small>
+          {TRUST_ITEMS.map((item, idx) => {
+            const Icon = TRUST_ICONS[idx] ?? ShieldCheckIcon;
+            return (
+              <div className="trust-item" key={item.title}>
+                <span className="trust-icon">
+                  <Icon />
+                </span>
+                <div>
+                  <strong>{item.title}</strong>
+                  <small>{item.subtitle}</small>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
 
@@ -121,7 +144,7 @@ export function HubPage() {
         <div className="wrap">
           <div className="section-head">
             <div className="kicker">Choose your journey</div>
-            <h2>All ASILI Tanzania Safari & Mountain Pages</h2>
+            <h2>All ASILI Tanzania safari &amp; mountain experiences</h2>
             <p>
               Filter by travel style or search by destination to open a dedicated experience
               page with tailored itineraries and direct enquiry.
@@ -148,7 +171,7 @@ export function HubPage() {
               <input
                 type="search"
                 aria-label="Search safari experiences"
-                placeholder="Search Serengeti, Kilimanjaro, luxury..."
+                placeholder="Search Serengeti, Kilimanjaro, luxury"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />
@@ -159,7 +182,7 @@ export function HubPage() {
                   aria-label="Clear search"
                   onClick={() => setSearchQuery('')}
                 >
-                  ×
+                  <CloseIcon width={15} height={15} />
                 </button>
               )}
             </div>
@@ -170,7 +193,7 @@ export function HubPage() {
               <h3 style={{ color: 'var(--forest)', marginBottom: 8 }}>
                 No matching safari experiences found
               </h3>
-              <p style={{ color: 'var(--muted)', fontSize: 13, marginBottom: 16 }}>
+              <p style={{ color: 'var(--muted)', fontSize: 14, marginBottom: 16 }}>
                 Try another keyword or reset your category filter.
               </p>
               <button
@@ -181,7 +204,7 @@ export function HubPage() {
                   setSearchQuery('');
                 }}
               >
-                SHOW ALL {CAMPAIGNS.length} EXPERIENCES
+                Show all {CAMPAIGNS.length} experiences
               </button>
             </div>
           ) : (
@@ -206,7 +229,8 @@ export function HubPage() {
                         <span>{camp.packagesSection.cards.length} sample packages</span>
                       </div>
                       <Link className="btn btn-green" to={`/${camp.slug}`}>
-                        OPEN EXPERIENCE →
+                        Open experience
+                        <ArrowRightIcon />
                       </Link>
                     </div>
                   </article>
@@ -221,10 +245,8 @@ export function HubPage() {
         <div className="wrap">
           <div className="section-head">
             <div className="kicker">Explore Tanzania</div>
-            <h2>Iconic parks, peaks & Indian Ocean islands.</h2>
-            <p>
-              Tap any destination below to pre-select it in your safari enquiry.
-            </p>
+            <h2>Iconic parks, peaks &amp; Indian Ocean islands</h2>
+            <p>Select any destination below to pre-fill your safari enquiry.</p>
           </div>
           <div className="dest-grid">
             {featuredDestinations.map((dest) => (
@@ -238,7 +260,10 @@ export function HubPage() {
                 <div className="dest-copy">
                   <small>{dest.small}</small>
                   <h3>{dest.title}</h3>
-                  <span className="dest-action-hint">Tap to enquire →</span>
+                  <span className="dest-action-hint">
+                    Enquire about {dest.title}
+                    <ArrowRightIcon width={13} height={13} />
+                  </span>
                 </div>
               </button>
             ))}
@@ -250,7 +275,7 @@ export function HubPage() {
         <div className="wrap">
           <div className="why-intro">
             <div className="kicker">Why travel with ASILI</div>
-            <h2>One centralized platform, local Arusha expertise.</h2>
+            <h2>One centralized platform, local Arusha expertise</h2>
             <p>
               Whether you are comparing budget safaris, luxury Serengeti lodges, or Kilimanjaro
               routes, our Arusha-based team helps you plan with clear pricing and honest advice.
@@ -280,7 +305,7 @@ export function HubPage() {
         <div className="wrap">
           <div className="section-head">
             <div className="kicker">Simple planning</div>
-            <h2>From your first idea to your Tanzania adventure.</h2>
+            <h2>From your first idea to your Tanzania adventure</h2>
           </div>
           <div className="steps">
             {PLANNING_STEPS.map((s) => (
@@ -297,17 +322,29 @@ export function HubPage() {
       <section className="enquiry" id="enquiry">
         <div className="wrap enquiry-grid">
           <div className="enquiry-copy">
-            <div className="kicker">Let’s plan your trip</div>
-            <h2>Tell us what you’d love to experience.</h2>
+            <div className="kicker">Plan your trip</div>
+            <h2>Tell us what you’d love to experience</h2>
             <p>
               Share a few details about your Tanzania holiday. Our Arusha-based team can follow
               up with itinerary ideas and a personalised quotation.
             </p>
             <div className="enquiry-points">
-              <span>Minimum two travellers for our safari packages</span>
-              <span>Wildlife safaris, Kilimanjaro and Zanzibar</span>
-              <span>Personal itinerary planning</span>
-              <span>Clear quotation before you confirm</span>
+              <span className="enquiry-point">
+                <CheckIcon />
+                Minimum two travellers for our safari packages
+              </span>
+              <span className="enquiry-point">
+                <CheckIcon />
+                Wildlife safaris, Kilimanjaro and Zanzibar
+              </span>
+              <span className="enquiry-point">
+                <CheckIcon />
+                Personal itinerary planning
+              </span>
+              <span className="enquiry-point">
+                <CheckIcon />
+                Clear quotation before you confirm
+              </span>
             </div>
           </div>
 
