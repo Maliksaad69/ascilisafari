@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { EnquiryForm } from '../components/EnquiryForm';
+import { HeroSection } from '../components/HeroSection';
 import {
   ArrowRightIcon,
   CheckIcon,
@@ -97,46 +98,23 @@ export function CampaignPage() {
 
   return (
     <Layout campaignLabel={data.shortLabel}>
-      <section
-        className="hero"
-        style={{
-          backgroundImage: `linear-gradient(90deg, rgba(10, 28, 22, 0.86) 0%, rgba(10, 28, 22, 0.6) 50%, rgba(10, 28, 22, 0.16) 100%), url('${data.heroBg}')`,
-        }}
-      >
-        <div className="wrap hero-content">
-          <div className="eyebrow">{data.heroEyebrow}</div>
-          <h1 dangerouslySetInnerHTML={{ __html: data.heroH1Html }} />
-          <p>{data.heroP}</p>
-
-          <div className="hero-actions">
-            <a className="btn" href="#enquiry">
-              Request a proposal
-              <ArrowRightIcon />
-            </a>
-            <a className="btn btn-light" href="#packages">
-              View packages
-            </a>
-          </div>
-
-          <div className="hero-signature">
-            {data.heroSignature.map((sig, idx) => (
-              <span key={sig} style={{ display: 'inline-flex', alignItems: 'center', gap: 12 }}>
-                {idx > 0 && <span className="hero-signature-dot" aria-hidden="true" />}
-                <span>{sig}</span>
-              </span>
-            ))}
-          </div>
-
-          <div className="hero-points">
-            {data.heroPoints.map((pt) => (
-              <span className="hero-point" key={pt}>
-                <CheckIcon />
-                {pt}
-              </span>
-            ))}
-          </div>
-        </div>
-      </section>
+      <HeroSection
+        variant={data.heroVariant}
+        eyebrow={data.heroEyebrow}
+        headlineHtml={data.heroH1Html}
+        description={data.heroP}
+        primaryCtaLabel="Request a proposal"
+        primaryCtaHref="#enquiry"
+        secondaryCtaLabel="View packages"
+        secondaryCtaHref="#packages"
+        signature={data.heroSignature}
+        points={data.heroPoints}
+        imageUrl={data.heroBg}
+        imageAlt={data.shortLabel}
+        imagePosition={data.heroPosition}
+        badge={data.heroBadge}
+        stats={data.heroStats}
+      />
 
       <div className="wrap trust-wrap">
         <div className="trust">

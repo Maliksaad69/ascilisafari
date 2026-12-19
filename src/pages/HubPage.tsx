@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EnquiryForm } from '../components/EnquiryForm';
+import { HeroSection } from '../components/HeroSection';
 import {
   ArrowRightIcon,
   CheckIcon,
@@ -68,58 +69,43 @@ export function HubPage() {
 
   return (
     <Layout isHub>
-      <section
-        className="hero"
-        style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(10, 28, 22, 0.88) 0%, rgba(10, 28, 22, 0.62) 52%, rgba(10, 28, 22, 0.2) 100%), url('https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88')",
-        }}
-      >
-        <div className="wrap hero-content">
-          <div className="eyebrow">Arusha, Tanzania</div>
-          <h1>Tanzania journeys, crafted locally</h1>
-          <p>
-            Browse all {CAMPAIGNS.length} specialized ASILI experiences—from budget and mid-range
-            wildlife safaris to Great Migration expeditions, Mount Kilimanjaro climbs, and
-            Zanzibar beach escapes.
-          </p>
-
-          <div className="hero-actions">
-            <a className="btn" href="#packages">
-              Explore all {CAMPAIGNS.length} experiences
-              <ArrowRightIcon />
-            </a>
-            <a className="btn btn-light" href="#enquiry">
-              Request custom proposal
-            </a>
+      <HeroSection
+        variant="editorial"
+        eyebrow="Arusha, Tanzania"
+        headlineText="Tanzania journeys, crafted locally"
+        description={`Browse all ${CAMPAIGNS.length} specialized ASILI experiences—from budget and mid-range wildlife safaris to Great Migration expeditions, Mount Kilimanjaro climbs, and Zanzibar beach escapes.`}
+        primaryCtaLabel={`Explore all ${CAMPAIGNS.length} experiences`}
+        primaryCtaHref="#packages"
+        secondaryCtaLabel="Request custom proposal"
+        secondaryCtaHref="#enquiry"
+        signature={['Serengeti', 'Ngorongoro', 'Kilimanjaro', 'Zanzibar']}
+        points={['Local Arusha-based team', 'Tailor-made itineraries', 'Safari, mountain & beach']}
+        imageUrl="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=86"
+        imageAlt="Elephants crossing the Tanzania savannah at sunset"
+        imagePosition="center 48%"
+        badge="Plan by experience"
+        stats={[
+          { label: 'Dedicated routes', value: `${CAMPAIGNS.length} pages` },
+          { label: 'Sample itineraries', value: `${CAMPAIGNS.length * 3} packages` },
+          { label: 'Starting from', value: '$980 pp' },
+        ]}
+        asideExtra={
+          <div className="hero-quick-links">
+            <Link className="hero-quick-link" to="/great-migration-safari">
+              Great Migration
+            </Link>
+            <Link className="hero-quick-link" to="/climbing-kilimanjaro-tanzania">
+              Kilimanjaro
+            </Link>
+            <Link className="hero-quick-link" to="/safari-zanzibar">
+              Safari + Zanzibar
+            </Link>
+            <Link className="hero-quick-link" to="/honeymoon-safari">
+              Honeymoon
+            </Link>
           </div>
-
-          <div className="hero-signature">
-            <span>Serengeti</span>
-            <span className="hero-signature-dot" aria-hidden="true" />
-            <span>Ngorongoro</span>
-            <span className="hero-signature-dot" aria-hidden="true" />
-            <span>Kilimanjaro</span>
-            <span className="hero-signature-dot" aria-hidden="true" />
-            <span>Zanzibar</span>
-          </div>
-
-          <div className="hero-points">
-            <span className="hero-point">
-              <CheckIcon />
-              Local Arusha-based team
-            </span>
-            <span className="hero-point">
-              <CheckIcon />
-              Tailor-made itineraries
-            </span>
-            <span className="hero-point">
-              <CheckIcon />
-              Safari, mountain &amp; beach
-            </span>
-          </div>
-        </div>
-      </section>
+        }
+      />
 
       <div className="wrap trust-wrap">
         <div className="trust">

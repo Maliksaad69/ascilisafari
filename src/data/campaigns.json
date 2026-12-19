@@ -4,7 +4,7 @@
     "title": "Affordable Tanzania Safari Packages | ASILI Safari",
     "description": "Explore affordable Tanzania safari packages with practical accommodation options and local planning from ASILI in Arusha.",
     "canonical": "https://asilisafari.com/budget-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Discover Tanzania, <em>within reach.</em>",
     "heroP": "Plan an affordable Tanzania wildlife safari with clear itinerary options. Tell us your travel dates and group size for a personalised quotation.",
@@ -185,6 +185,23 @@
         "question": "Are the displayed prices fixed?",
         "answer": "Guide prices depend on travel season, group size, and accommodation availability. Request a proposal for an exact quote."
       }
+    ],
+    "heroVariant": "compact-conversion",
+    "heroPosition": "center 52%",
+    "heroBadge": "Value Northern Circuit",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$980 pp"
+      },
+      {
+        "label": "Typical length",
+        "value": "3–5 days"
+      },
+      {
+        "label": "Stays",
+        "value": "Camping & value lodges"
+      }
     ]
   },
   {
@@ -192,7 +209,7 @@
     "title": "Climbing Kilimanjaro Tanzania | ASILI Safari",
     "description": "Climb Mount Kilimanjaro in Tanzania with a locally based team. Explore Machame, Lemosho, Marangu and other route options, then request a personalised trekking plan.",
     "canonical": "https://asilisafari.com/climbing-kilimanjaro-tanzania/",
-    "heroBg": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Kilimanjaro trekking with a local Tanzania team",
     "heroH1Html": "Climb <em>Kilimanjaro, Tanzania.</em>",
     "heroP": "Reach for the roof of Africa with a guided Mount Kilimanjaro trek. Compare routes, choose your trek duration and tell us when you would like to climb.",
@@ -372,6 +389,23 @@
         "question": "Can I combine a Kilimanjaro climb with a safari?",
         "answer": "Yes, many climbers add a 3- to 5-day Serengeti & Ngorongoro safari or fly to Zanzibar afterwards."
       }
+    ],
+    "heroVariant": "split-showcase",
+    "heroPosition": "center 40%",
+    "heroBadge": "Uhuru Peak · 5,895 m",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$1,820 pp"
+      },
+      {
+        "label": "Routes",
+        "value": "Machame, Lemosho, Marangu"
+      },
+      {
+        "label": "Duration",
+        "value": "6–8 days"
+      }
     ]
   },
   {
@@ -379,7 +413,7 @@
     "title": "Tanzania Family Safari Packages | ASILI Safari",
     "description": "Plan a Tanzania family safari with an itinerary shaped around your family, travel dates, interests and preferred accommodation.",
     "canonical": "https://asilisafari.com/family-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Make memories on a <em>family safari.</em>",
     "heroP": "Discover Tanzania together. Our local team can help plan a family-friendly safari with wildlife experiences, comfortable stays and a pace that suits your trip.",
@@ -560,6 +594,23 @@
         "question": "Can we add Zanzibar after the safari?",
         "answer": "Yes, a few days on Zanzibar's calm beaches is a popular way for families to unwind after game drives."
       }
+    ],
+    "heroVariant": "split-showcase",
+    "heroPosition": "center 30%",
+    "heroBadge": "Private Family 4x4",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$2,150 pp"
+      },
+      {
+        "label": "Vehicle",
+        "value": "Private Land Cruiser"
+      },
+      {
+        "label": "Duration",
+        "value": "4–8 days"
+      }
     ]
   },
   {
@@ -567,7 +618,7 @@
     "title": "Great Migration Safaris Tanzania | ASILI Safari",
     "description": "Plan a Tanzania Great Migration safari with ASILI. Explore Serengeti migration experiences and request an itinerary based on your travel dates.",
     "canonical": "https://asilisafari.com/great-migration-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Follow the <em>Great Migration.</em>",
     "heroP": "Plan a journey around the Great Wildebeest Migration in Tanzania. Tell us when you are travelling and we’ll help discuss suitable Serengeti areas and safari options.",
@@ -748,6 +799,23 @@
         "question": "Are river crossings guaranteed?",
         "answer": "Wildlife movement is natural and unpredictable, though staying 3+ nights in the right sector maximizes your chances."
       }
+    ],
+    "heroVariant": "editorial",
+    "heroPosition": "center 35%",
+    "heroBadge": "Year-round herd tracking",
+    "heroStats": [
+      {
+        "label": "Ndutu calving",
+        "value": "Jan–Mar"
+      },
+      {
+        "label": "Mara crossings",
+        "value": "Jul–Oct"
+      },
+      {
+        "label": "Starting from",
+        "value": "$2,680 pp"
+      }
     ]
   },
   {
@@ -755,7 +823,7 @@
     "title": "Tanzania Group Joining Safaris | ASILI Safari",
     "description": "Join a Tanzania group safari with ASILI. Ask about available dates, group size and shared safari options for your journey.",
     "canonical": "https://asilisafari.com/group-joining-safaris/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Share the adventure. <em>Join a safari.</em>",
     "heroP": "Discover Tanzania on a group-joining safari. Tell us your preferred dates and group size so we can discuss suitable shared-trip options and availability.",
@@ -936,6 +1004,23 @@
         "question": "How far in advance should I reserve a seat?",
         "answer": "Booking 4 to 8 weeks ahead is recommended during peak dry months (June–October and December–February)."
       }
+    ],
+    "heroVariant": "compact-conversion",
+    "heroPosition": "center 55%",
+    "heroBadge": "Small-group departures",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$990 pp"
+      },
+      {
+        "label": "Group size",
+        "value": "Max 6–7 guests"
+      },
+      {
+        "label": "Solo travellers",
+        "value": "Welcome to join"
+      }
     ]
   },
   {
@@ -943,7 +1028,7 @@
     "title": "Tanzania Honeymoon Safari Packages | ASILI Safari",
     "description": "Celebrate with a Tanzania honeymoon safari. Explore romantic wildlife journeys and optional Zanzibar beach stays with ASILI.",
     "canonical": "https://asilisafari.com/honeymoon-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Your <em>honeymoon in Tanzania.</em>",
     "heroP": "Celebrate your journey with a memorable Tanzania safari, with the option to add time on Zanzibar’s Indian Ocean beaches. Let us help shape your trip.",
@@ -1124,6 +1209,23 @@
         "question": "When is the best season for a honeymoon?",
         "answer": "June–October and December–March offer great wildlife and beach weather, while April–May offers lush green-season rates."
       }
+    ],
+    "heroVariant": "centered-cinema",
+    "heroPosition": "center 55%",
+    "heroBadge": "Private bush & beach",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$4,250 pp"
+      },
+      {
+        "label": "Typical length",
+        "value": "6–10 days"
+      },
+      {
+        "label": "Experience",
+        "value": "Private 4x4 & Zanzibar"
+      }
     ]
   },
   {
@@ -1131,7 +1233,7 @@
     "title": "Luxury Tanzania Safari Packages | ASILI Safari",
     "description": "Discover luxury Tanzania safari packages with carefully selected camps, private guiding and personalised itinerary planning by ASILI.",
     "canonical": "https://asilisafari.com/luxury-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Experience <em>Luxury in the Wild.</em>",
     "heroP": "Enjoy a thoughtfully planned Tanzania safari with comfortable camps, memorable wildlife experiences and personal support from our local team.",
@@ -1312,6 +1414,23 @@
         "question": "Are the prices fixed?",
         "answer": "Displayed rates are guide examples per person. Final pricing reflects exact travel dates and lodge selection."
       }
+    ],
+    "heroVariant": "centered-cinema",
+    "heroPosition": "center 45%",
+    "heroBadge": "Curated luxury collection",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$3,950 pp"
+      },
+      {
+        "label": "Typical length",
+        "value": "4–8 days"
+      },
+      {
+        "label": "Transfers",
+        "value": "Scenic bush flights"
+      }
     ]
   },
   {
@@ -1319,7 +1438,7 @@
     "title": "Mid-Range Tanzania Safari Packages | ASILI Safari",
     "description": "Find mid-range Tanzania safari packages combining comfortable accommodation, wildlife experiences and personalised planning with ASILI.",
     "canonical": "https://asilisafari.com/mid-range-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "A safari with <em>the right balance.</em>",
     "heroP": "Explore Tanzania with a comfortable mid-range safari. Share your dates, group size and preferred destinations and we’ll prepare a suitable itinerary.",
@@ -1500,6 +1619,23 @@
         "question": "When should we book mid-range lodges?",
         "answer": "Popular mid-range camps inside Serengeti fill up 4–6 months ahead for peak season."
       }
+    ],
+    "heroVariant": "compact-conversion",
+    "heroPosition": "center 45%",
+    "heroBadge": "Comfort & value balanced",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$1,790 pp"
+      },
+      {
+        "label": "Typical length",
+        "value": "4–7 days"
+      },
+      {
+        "label": "Stays",
+        "value": "En-suite camps & lodges"
+      }
     ]
   },
   {
@@ -1507,7 +1643,7 @@
     "title": "Tanzania Safari and Zanzibar Packages | ASILI Safari",
     "description": "Combine a Tanzania wildlife safari with a Zanzibar beach holiday. Ask ASILI to plan your safari and island extension in one journey.",
     "canonical": "https://asilisafari.com/safari-zanzibar/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Safari by day. <em>Zanzibar by the sea.</em>",
     "heroP": "Combine unforgettable wildlife experiences in Tanzania with time to unwind on Zanzibar. Tell us your dates and we’ll help plan both parts of your holiday.",
@@ -1688,6 +1824,23 @@
         "question": "Can we start in Zanzibar and do the safari second?",
         "answer": "Yes, though most guests prefer safari first and beach second to unwind after early game drives."
       }
+    ],
+    "heroVariant": "split-showcase",
+    "heroPosition": "center 60%",
+    "heroBadge": "Savannah to Indian Ocean",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$2,690 pp"
+      },
+      {
+        "label": "Flights",
+        "value": "Direct bush-to-beach"
+      },
+      {
+        "label": "Duration",
+        "value": "6–10 days"
+      }
     ]
   },
   {
@@ -1695,7 +1848,7 @@
     "title": "Serengeti Luxury Safari | Tanzania | ASILI Safari",
     "description": "Discover luxury Tanzania safari packages with carefully selected camps, private guiding and personalised itinerary planning by ASILI.",
     "canonical": "https://asilisafari.com/serengeti-luxury-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Private luxury safari · Tanzania",
     "heroH1Html": "Serengeti <em>Luxury Safari.</em>",
     "heroP": "Enjoy a thoughtfully planned Tanzania safari with comfortable camps, memorable wildlife experiences and personal support from our local team.",
@@ -1875,6 +2028,23 @@
         "question": "Are park fees and conservation levies included?",
         "answer": "Yes, all Serengeti park fees and camp concession fees are included in your quote."
       }
+    ],
+    "heroVariant": "centered-cinema",
+    "heroPosition": "center 48%",
+    "heroBadge": "Private Serengeti reserves",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$4,190 pp"
+      },
+      {
+        "label": "Typical length",
+        "value": "4–7 days"
+      },
+      {
+        "label": "Style",
+        "value": "Fly-in luxury camps"
+      }
     ]
   },
   {
@@ -1882,7 +2052,7 @@
     "title": "Serengeti Safari Tours in Tanzania | ASILI Safari",
     "description": "Explore Serengeti safari tours with a local Tanzania team. Plan private wildlife drives, choose your travel dates and request a tailored Serengeti safari quote.",
     "canonical": "https://asilisafari.com/serengeti-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=88",
+    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=86",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Explore the <em>Serengeti.</em>",
     "heroP": "Discover the Serengeti with a local Tanzania safari team. Experience its wide-open plains, remarkable wildlife and unforgettable game drives. Tell us your dates and group size and we’ll help plan your journey.",
@@ -2062,6 +2232,23 @@
       {
         "question": "Can I choose between tented camps and lodges?",
         "answer": "Yes, we offer budget, mid-range, and luxury tented camps and lodges inside the park."
+      }
+    ],
+    "heroVariant": "editorial",
+    "heroPosition": "center 50%",
+    "heroBadge": "Seronera & Northern Plains",
+    "heroStats": [
+      {
+        "label": "Starting from",
+        "value": "$2,120 pp"
+      },
+      {
+        "label": "Big cats",
+        "value": "Year-round sightings"
+      },
+      {
+        "label": "Options",
+        "value": "Fly-in or overland"
       }
     ]
   }

@@ -4,6 +4,17 @@ export type HubCategory =
   | 'Family & Group'
   | 'Kilimanjaro & Zanzibar';
 
+export type HeroVariant =
+  | 'editorial'
+  | 'split-showcase'
+  | 'centered-cinema'
+  | 'compact-conversion';
+
+export interface HeroStat {
+  label: string;
+  value: string;
+}
+
 export interface RouteStop {
   label: string;
   value: string;
@@ -40,6 +51,10 @@ export interface CampaignPageData {
   description: string;
   canonical: string;
   heroBg: string;
+  heroVariant?: HeroVariant;
+  heroPosition?: string;
+  heroBadge?: string;
+  heroStats?: HeroStat[];
   heroEyebrow: string;
   heroH1Html: string;
   heroP: string;
