@@ -69,6 +69,7 @@ export interface CampaignPageData {
     points: string[];
     defaultInterest: string;
   };
+  faqItems?: FaqItem[];
 }
 
 export interface FaqItem {

@@ -306,9 +306,9 @@ header {
 }
 
 .hero {
-  min-height: 640px;
+  min-height: 560px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   color: var(--white);
   position: relative;
   background-position: center;
@@ -318,7 +318,7 @@ header {
 .hero-content {
   position: relative;
   z-index: 1;
-  padding: 132px 0 80px;
+  padding: 96px 0 84px;
   max-width: 680px;
 }
 
@@ -1406,11 +1406,11 @@ footer {
     min-height: 40px;
   }
   .hero {
-    min-height: 580px;
+    min-height: 500px;
     background-position: 58% center;
   }
   .hero-content {
-    padding: 132px 0 64px;
+    padding: 108px 0 56px;
   }
   .hero p {
     font-size: 15px;

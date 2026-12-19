@@ -57,71 +57,71 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Affordable itineraries",
+      "heading": "2026/2027 – Budget Tanzania Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Elephants in Tarangire National Park",
+          "title": "3 Days – Tarangire & Ngorongoro Budget Safari",
+          "category": "Budget Safari",
+          "price": "$980",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
+              "label": "Start",
+              "value": "Arusha"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
+              "label": "You visit",
+              "value": "Tarangire, Ngorongoro Crater"
             },
             {
-              "label": "END",
-              "value": "Zanzibar International Airport"
+              "label": "End",
+              "value": "Arusha"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
+          "alt": "Lake Manyara and Rift Valley landscape",
+          "title": "4 Days – Serengeti & Ngorongoro Camping Safari",
+          "category": "Budget Safari",
+          "price": "$1,340",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Arusha, Central Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Wildlife on the Serengeti plains",
+          "title": "5 Days – Northern Circuit Budget Safari",
+          "category": "Budget Safari",
+          "price": "$1,650",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Serengeti, Ngorongoro, Lake Manyara"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
@@ -129,24 +129,24 @@
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Smart value with ASILI",
+      "heading": "Practical Tanzania safaris without cutting corners on wildlife.",
+      "sub": "We keep costs clear by pairing well-located public campsites and value lodges with experienced Arusha guides and 4x4 Land Cruisers.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Transparent budget breakdown",
+          "desc": "Park fees, transport, meals and guide costs are clearly itemized before you book."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Same iconic wildlife parks",
+          "desc": "Visit Tarangire, Serengeti and Ngorongoro Crater with no compromise on game-drive time."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Flexible camping or value lodges",
+          "desc": "Choose classic tented camping or upgrade specific nights to budget-friendly lodges."
         }
       ]
     },
@@ -163,7 +163,29 @@
       "defaultInterest": "Tanzania wildlife safari"
     },
     "hubCategory": "Wildlife Safaris",
-    "shortLabel": "Budget Safari"
+    "shortLabel": "Budget Safari",
+    "faqItems": [
+      {
+        "question": "What is included in a budget Tanzania safari?",
+        "answer": "Budget packages include 4x4 safari transport with pop-up roof, park conservation fees, an English-speaking driver-guide, accommodation or camping gear, and meals on safari."
+      },
+      {
+        "question": "Can I mix camping nights with a lodge night?",
+        "answer": "Yes. Many travellers camp in Tarangire and Serengeti and stay at a value lodge near Karatu or Ngorongoro."
+      },
+      {
+        "question": "How can I lower the per-person cost?",
+        "answer": "Travelling in a group of 4 to 6 people or joining a scheduled small-group departure reduces shared vehicle and guide costs."
+      },
+      {
+        "question": "Are park fees included in the guide price?",
+        "answer": "Yes, Tanzania national park and Ngorongoro Crater fees are factored into our proposal quotes."
+      },
+      {
+        "question": "Are the displayed prices fixed?",
+        "answer": "Guide prices depend on travel season, group size, and accommodation availability. Request a proposal for an exact quote."
+      }
+    ]
   },
   {
     "slug": "climbing-kilimanjaro-tanzania",
@@ -185,108 +207,108 @@
       "Experienced mountain crew"
     ],
     "destSection": {
-      "kicker": "Explore Tanzania",
-      "heading": "Discover the places that make Tanzania unforgettable.",
-      "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
+      "kicker": "Kilimanjaro routes & zones",
+      "heading": "Choose the route that fits your pace and acclimatisation.",
+      "sub": "From rainforest trails to alpine desert and Uhuru Peak, each Kilimanjaro route offers a distinct rhythm and scenery.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
-          "small": "Wildlife & Great Migration",
-          "title": "Serengeti"
+          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=82",
+          "alt": "Mount Kilimanjaro summit",
+          "small": "7–8 days · High acclimatisation",
+          "title": "Lemosho Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
-          "small": "Wildlife in a volcanic caldera",
-          "title": "Ngorongoro"
+          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
+          "alt": "Machame trail",
+          "small": "6–7 days · Scenic ridge",
+          "title": "Machame Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
-          "small": "Elephants & baobabs",
-          "title": "Tarangire"
+          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Alpine plateau",
+          "small": "5–6 days · Hut accommodation",
+          "title": "Marangu Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
-          "small": "Mountain adventure",
-          "title": "Kilimanjaro"
+          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "alt": "Rongai northern approach",
+          "small": "6–7 days · Quiet northern trail",
+          "title": "Rongai Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
-          "small": "Indian Ocean escape",
-          "title": "Zanzibar"
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "alt": "Post-climb Zanzibar recovery",
+          "small": "Optional beach extension",
+          "title": "Zanzibar Recovery"
         }
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Summit itineraries",
+      "heading": "2026/2027 – Kilimanjaro Climbing Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=82",
+          "alt": "Mount Kilimanjaro peak",
+          "title": "6 Days – Marangu Route Hut Climb",
+          "category": "Kilimanjaro Climb",
+          "price": "$1,820",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
+              "label": "You visit",
+              "value": "Moshi, Mandara, Horombo & Kibo Huts, Uhuru Peak"
             },
             {
-              "label": "END",
-              "value": "Zanzibar International Airport"
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
+          "alt": "Kilimanjaro Machame trail",
+          "title": "7 Days – Machame Route Whiskey Trail",
+          "category": "Kilimanjaro Climb",
+          "price": "$2,090",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Machame Gate, Shira, Barranco Wall, Barafu, Uhuru Peak"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Lemosho plateau trek",
+          "title": "8 Days – Lemosho Route Scenic Acclimatisation",
+          "category": "Kilimanjaro Climb",
+          "price": "$2,390",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Londorossi Gate, Shira Plateau, Lava Tower, Uhuru Peak"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
@@ -294,24 +316,24 @@
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Climb with local mountain crew",
+      "heading": "Kilimanjaro climbs led by experienced Moshi & Arusha guides.",
+      "sub": "Safe pacing, thorough acclimatisation schedules, quality mountain tents, and attentive support from gate to summit.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Acclimatisation-first pacing",
+          "desc": "7- and 8-day itineraries built around 'climb high, sleep low' profiles."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Certified mountain guides",
+          "desc": "Wilderness first-aid trained lead guides, daily pulse-oximeter checks, and emergency oxygen."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Combine climb + safari or Zanzibar",
+          "desc": "Add a 3-day northern safari or Zanzibar beach rest right after your descent."
         }
       ]
     },
@@ -328,7 +350,29 @@
       "defaultInterest": "Kilimanjaro climbing"
     },
     "hubCategory": "Kilimanjaro & Zanzibar",
-    "shortLabel": "Climbing Kilimanjaro"
+    "shortLabel": "Climbing Kilimanjaro",
+    "faqItems": [
+      {
+        "question": "Which Kilimanjaro route has the highest summit success?",
+        "answer": "7-day Machame and 8-day Lemosho routes offer strong acclimatisation profiles and consistently high summit success rates."
+      },
+      {
+        "question": "Do I need technical mountaineering experience?",
+        "answer": "No technical climbing gear or ropes are required. Kilimanjaro is a high-altitude trek requiring steady fitness and proper pacing."
+      },
+      {
+        "question": "When is the best time to climb Kilimanjaro?",
+        "answer": "January–March and June–October offer the clearest and driest conditions on the mountain."
+      },
+      {
+        "question": "What gear is provided by ASILI?",
+        "answer": "We provide four-season sleeping tents, dining tent, tables, chairs, and safety equipment. Personal gear rental is available in Arusha/Moshi."
+      },
+      {
+        "question": "Can I combine a Kilimanjaro climb with a safari?",
+        "answer": "Yes, many climbers add a 3- to 5-day Serengeti & Ngorongoro safari or fly to Zanzibar afterwards."
+      }
+    ]
   },
   {
     "slug": "family-safari",
@@ -388,96 +432,96 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Family-friendly pacing",
+      "heading": "2026/2027 – Tanzania Family Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=900&q=82",
+          "alt": "Giraffes on the savannah",
+          "title": "4 Days – Tarangire & Ngorongoro Family Safari",
+          "category": "Family Safari",
+          "price": "$2,150",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
-            },
-            {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
+              "label": "You visit",
               "value": "Arusha, Tarangire, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Family wildlife viewing in Serengeti",
+          "title": "6 Days – Serengeti & Crater Family Adventure",
+          "category": "Family Safari",
+          "price": "$3,120",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Central Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "alt": "Zanzibar family beach",
+          "title": "8 Days – Wildlife Safari & Zanzibar Family Holiday",
+          "category": "Family Safari",
+          "price": "$3,890",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Tarangire, Ngorongoro, Serengeti, Zanzibar Coast"
+            },
+            {
+              "label": "End",
+              "value": "Zanzibar International Airport"
             }
           ]
         }
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Designed for all ages",
+      "heading": "Unrushed game drives and welcoming family lodges.",
+      "sub": "We plan shorter drive times, interconnecting family suites, and engaging wildlife guides who keep younger travellers curious.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Private 4x4 safari vehicle",
+          "desc": "Stop whenever the kids want a break, take photos, or watch elephants by the river."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Family rooms & swimming pools",
+          "desc": "Carefully selected lodges with family cottages, pools, and kid-friendly dining."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Balanced drive distances",
+          "desc": "Optional bush flights or well-paced stops so children stay energized."
         }
       ]
     },
@@ -494,7 +538,29 @@
       "defaultInterest": "Tanzania wildlife safari"
     },
     "hubCategory": "Family & Group",
-    "shortLabel": "Family Safari"
+    "shortLabel": "Family Safari",
+    "faqItems": [
+      {
+        "question": "What is the best age for children on a Tanzania safari?",
+        "answer": "Children aged 5 and above usually enjoy game drives most, though we tailor private itineraries for families with younger children too."
+      },
+      {
+        "question": "Do lodges offer family rooms or interconnecting tents?",
+        "answer": "Yes. We prioritize lodges and tented camps with spacious family suites or adjoining rooms."
+      },
+      {
+        "question": "Are child discounts available?",
+        "answer": "Many lodges and national parks offer reduced rates for children under 12 or 16. We include exact child pricing in your quote."
+      },
+      {
+        "question": "Can we keep driving hours short?",
+        "answer": "Yes. Combining Tarangire, Lake Manyara, and Ngorongoro—or flying from Serengeti—keeps road time comfortable."
+      },
+      {
+        "question": "Can we add Zanzibar after the safari?",
+        "answer": "Yes, a few days on Zanzibar's calm beaches is a popular way for families to unwind after game drives."
+      }
+    ]
   },
   {
     "slug": "great-migration-safari",
@@ -554,71 +620,71 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Seasonal migration routes",
+      "heading": "2026/2027 – Great Migration Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
-              "value": "Zanzibar International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
-            },
-            {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
-              "value": "Kilimanjaro International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
-            },
-            {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
-            }
-          ]
-        },
-        {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Wildebeest migration herds",
+          "title": "5 Days – Ndutu Calving Season Migration Safari",
+          "category": "Great Migration",
+          "price": "$2,680",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Southern Serengeti (Ndutu), Ngorongoro"
             },
             {
-              "label": "END",
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Predators following the herds",
+          "title": "6 Days – Mara River Crossing Migration Safari",
+          "category": "Great Migration",
+          "price": "$3,290",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Central Serengeti, Northern Serengeti (Kogatende)"
+            },
+            {
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "alt": "Ngorongoro and Serengeti plains",
+          "title": "7 Days – Great Migration & Ngorongoro Crater",
+          "category": "Great Migration",
+          "price": "$3,750",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Tarangire, Central & Northern Serengeti, Ngorongoro"
+            },
+            {
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
@@ -626,24 +692,24 @@
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Timed to the herds",
+      "heading": "Right region, right month, mobile camps close to the action.",
+      "sub": "The Great Migration moves year-round across the Serengeti ecosystem. We match your travel dates to where the herds are concentrated.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Month-by-month herd tracking",
+          "desc": "Ndutu calving (Jan–Mar), Western Corridor (May–Jun), and Mara River crossings (Jul–Oct)."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Strategic camp locations",
+          "desc": "Stay inside the right Serengeti sector so you spend mornings with wildlife, not in transit."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Fly-in options available",
+          "desc": "Fly directly into Kogatende, Seronera, or Ndutu airstrips to maximize viewing time."
         }
       ]
     },
@@ -660,7 +726,29 @@
       "defaultInterest": "Serengeti & Great Migration"
     },
     "hubCategory": "Wildlife Safaris",
-    "shortLabel": "Great Migration"
+    "shortLabel": "Great Migration",
+    "faqItems": [
+      {
+        "question": "When is the best time to see Mara River crossings?",
+        "answer": "River crossings typically peak between July and October in the Northern Serengeti (Kogatende and Lamai)."
+      },
+      {
+        "question": "What happens during the calving season?",
+        "answer": "From January to March, hundreds of thousands of wildebeest gather on the southern Ndutu plains, attracting high predator activity."
+      },
+      {
+        "question": "How many days do I need for a Migration safari?",
+        "answer": "We recommend at least 5 to 7 days so you have dedicated full days in the active Serengeti sector."
+      },
+      {
+        "question": "Should we fly or drive to Northern Serengeti?",
+        "answer": "For Northern Serengeti (Jul–Oct), flying in at least one direction saves a full day of driving."
+      },
+      {
+        "question": "Are river crossings guaranteed?",
+        "answer": "Wildlife movement is natural and unpredictable, though staying 3+ nights in the right sector maximizes your chances."
+      }
+    ]
   },
   {
     "slug": "group-joining-safaris",
@@ -720,96 +808,96 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Scheduled small groups",
+      "heading": "2026/2027 – Tanzania Group Joining Safaris",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Group safari vehicle in Tarangire",
+          "title": "3 Days – Group Joining Tarangire & Crater",
+          "category": "Group Joining",
+          "price": "$990",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
+              "label": "Start",
+              "value": "Arusha"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
+              "label": "You visit",
+              "value": "Tarangire, Ngorongoro Crater"
             },
             {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
-              "value": "Kilimanjaro International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
-            },
-            {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
+              "label": "End",
+              "value": "Arusha"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Serengeti plains game drive",
+          "title": "4 Days – Small Group Serengeti & Ngorongoro",
+          "category": "Group Joining",
+          "price": "$1,420",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Kilimanjaro International Airport"
+              "label": "Start",
+              "value": "Arusha"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Central Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
+              "label": "End",
+              "value": "Arusha"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "alt": "Ngorongoro Crater rim",
+          "title": "6 Days – Northern Circuit Group Safari",
+          "category": "Group Joining",
+          "price": "$1,980",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Arusha"
+            },
+            {
+              "label": "You visit",
+              "value": "Tarangire, Serengeti, Ngorongoro, Lake Manyara"
+            },
+            {
+              "label": "End",
+              "value": "Arusha"
             }
           ]
         }
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Share the journey & cost",
+      "heading": "Small-group departures with guaranteed window seats.",
+      "sub": "Ideal for solo travellers, couples, or friends looking to share a 4x4 Land Cruiser without sacrificing comfort.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Max 6–7 guests per 4x4",
+          "desc": "Every traveller gets a window seat and unobstructed pop-up roof viewing."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Solo traveller friendly",
+          "desc": "Join an existing Arusha departure instead of paying for a private vehicle alone."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Weekly northern departures",
+          "desc": "Consistent departure dates from Arusha across budget and mid-range tiers."
         }
       ]
     },
@@ -826,7 +914,29 @@
       "defaultInterest": "Tanzania wildlife safari"
     },
     "hubCategory": "Family & Group",
-    "shortLabel": "Group Joining"
+    "shortLabel": "Group Joining",
+    "faqItems": [
+      {
+        "question": "Can I join a group safari as a solo traveller?",
+        "answer": "Yes. Group joining safaris are designed so solo travellers can share vehicle and guide costs with fellow guests."
+      },
+      {
+        "question": "How many people are in one safari vehicle?",
+        "answer": "We cap our 4x4 Land Cruisers at 6 to 7 passengers so everyone has a guaranteed window seat."
+      },
+      {
+        "question": "Where do group joining safaris start and end?",
+        "answer": "Most group departures start and finish in Arusha, with airport transfers from Kilimanjaro (JRO) easily arranged."
+      },
+      {
+        "question": "What accommodation style is used?",
+        "answer": "We run both budget camping group departures and mid-range lodge group departures."
+      },
+      {
+        "question": "How far in advance should I reserve a seat?",
+        "answer": "Booking 4 to 8 weeks ahead is recommended during peak dry months (June–October and December–February)."
+      }
+    ]
   },
   {
     "slug": "honeymoon-safari",
@@ -886,96 +996,96 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Romantic bush & beach",
+      "heading": "2026/2027 – Tanzania Honeymoon Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Private Serengeti sundowner",
+          "title": "6 Days – Romantic Serengeti & Crater Honeymoon",
+          "category": "Honeymoon Safari",
+          "price": "$4,250",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
+              "label": "You visit",
+              "value": "Tarangire, Central Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
-              "value": "Zanzibar International Airport"
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "alt": "Zanzibar turquoise lagoon",
+          "title": "8 Days – Luxury Bush & Zanzibar Honeymoon",
+          "category": "Honeymoon Safari",
+          "price": "$5,180",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Ngorongoro, Serengeti, Zanzibar East Coast"
             },
             {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
+              "label": "End",
+              "value": "Zanzibar International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Intimate tented camp in Serengeti",
+          "title": "10 Days – Private Tanzania Honeymoon Escape",
+          "category": "Honeymoon Safari",
+          "price": "$6,490",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Ngorongoro, Serengeti, Zanzibar Villa"
             },
             {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
+              "label": "End",
+              "value": "Zanzibar International Airport"
             }
           ]
         }
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Crafted for two",
+      "heading": "Intimate tented camps, private game drives, and oceanfront villas.",
+      "sub": "Celebrate your marriage with candlelit bush dinners, private sundowners, and seamless flights to Zanzibar.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "100% private safari vehicle",
+          "desc": "Explore at your own rhythm with just the two of you and your dedicated guide."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Boutique honeymoon camps",
+          "desc": "Handpicked intimate camps with freestanding tubs, private decks, and stargazing beds."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Seamless bush-to-beach flights",
+          "desc": "Fly directly from the Serengeti airstrip to Zanzibar's white-sand beaches."
         }
       ]
     },
@@ -992,7 +1102,29 @@
       "defaultInterest": "Safari + Zanzibar"
     },
     "hubCategory": "Luxury & Honeymoon",
-    "shortLabel": "Honeymoon Safari"
+    "shortLabel": "Honeymoon Safari",
+    "faqItems": [
+      {
+        "question": "Are honeymoon safaris completely private?",
+        "answer": "Yes. All our honeymoon packages include a private 4x4 safari vehicle and dedicated guide."
+      },
+      {
+        "question": "Can we combine Serengeti with a Zanzibar beach stay?",
+        "answer": "Yes, bush-and-beach is our most popular honeymoon format, with direct flights from Serengeti to Zanzibar."
+      },
+      {
+        "question": "Do lodges offer honeymoon perks?",
+        "answer": "Many partner camps include private bush dinners, sundowners, or complimentary room upgrades when notified in advance."
+      },
+      {
+        "question": "Can we add a hot air balloon safari?",
+        "answer": "Yes, a sunrise balloon flight over the Serengeti with champagne breakfast can be added to any itinerary."
+      },
+      {
+        "question": "When is the best season for a honeymoon?",
+        "answer": "June–October and December–March offer great wildlife and beach weather, while April–May offers lush green-season rates."
+      }
+    ]
   },
   {
     "slug": "luxury-safari",
@@ -1052,96 +1184,96 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Curated luxury collection",
+      "heading": "2026/2027 – Luxury Tanzania Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "alt": "Ngorongoro crater luxury view",
+          "title": "4 Days – Luxury Tarangire & Ngorongoro Escarpment",
+          "category": "Luxury Safari",
+          "price": "$3,950",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
-            },
-            {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
+              "label": "You visit",
               "value": "Arusha, Tarangire, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Luxury tented suite in Serengeti",
+          "title": "6 Days – Private Serengeti & Crater Luxury Safari",
+          "category": "Luxury Safari",
+          "price": "$5,890",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "alt": "Private fly-in safari and coast",
+          "title": "8 Days – Signature Tanzania Fly-In Luxury",
+          "category": "Luxury Safari",
+          "price": "$7,650",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Ngorongoro, Serengeti, Zanzibar Private Resort"
+            },
+            {
+              "label": "End",
+              "value": "Zanzibar International Airport"
             }
           ]
         }
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Private & unhurried",
+      "heading": "Premier lodges, scenic bush flights, and bespoke guiding.",
+      "sub": "Every detail—from VIP airport fast-track to private conservation camps—is arranged around your preferences.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Handpicked luxury camps",
+          "desc": "Stay in acclaimed design-forward tented camps and crater-rim sanctuaries."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Domestic bush flights",
+          "desc": "Minimize long road transfers with scenic light-aircraft hops between parks."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Senior specialist guides",
+          "desc": "Travel with seasoned naturalist guides known for wildlife photography and tracking."
         }
       ]
     },
@@ -1158,7 +1290,29 @@
       "defaultInterest": ""
     },
     "hubCategory": "Luxury & Honeymoon",
-    "shortLabel": "Luxury Safari"
+    "shortLabel": "Luxury Safari",
+    "faqItems": [
+      {
+        "question": "What defines a luxury safari with ASILI?",
+        "answer": "Private 4x4 vehicles, top-tier tented camps or lodges inside prime wildlife zones, internal bush flights, and personalized concierge support."
+      },
+      {
+        "question": "Are domestic flights included in fly-in packages?",
+        "answer": "Yes, scheduled or private charter flights between airstrips are included in our fly-in luxury quotes."
+      },
+      {
+        "question": "Can dietary or special occasion requests be accommodated?",
+        "answer": "Yes, our partner lodges cater to all dietary requirements and special celebrations."
+      },
+      {
+        "question": "Is airport VIP meet-and-greet available?",
+        "answer": "Yes, we can arrange fast-track arrival assistance at Kilimanjaro and Zanzibar airports."
+      },
+      {
+        "question": "Are the prices fixed?",
+        "answer": "Displayed rates are guide examples per person. Final pricing reflects exact travel dates and lodge selection."
+      }
+    ]
   },
   {
     "slug": "mid-range-safari",
@@ -1218,71 +1372,71 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Comfort & value balanced",
+      "heading": "2026/2027 – Mid-Range Tanzania Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Mid-range lodge overlooking Tarangire",
+          "title": "4 Days – Mid-Range Tarangire & Ngorongoro",
+          "category": "Mid-Range Safari",
+          "price": "$1,790",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
-            },
-            {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
+              "label": "You visit",
               "value": "Arusha, Tarangire, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Tented camp in Central Serengeti",
+          "title": "5 Days – Serengeti & Crater Lodge Safari",
+          "category": "Mid-Range Safari",
+          "price": "$2,380",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Central Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=900&q=82",
+          "alt": "Northern circuit wildlife",
+          "title": "7 Days – Classic Northern Circuit Mid-Range",
+          "category": "Mid-Range Safari",
+          "price": "$3,150",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Tarangire, Serengeti, Ngorongoro, Lake Manyara"
+            },
+            {
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
@@ -1290,24 +1444,24 @@
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "The sweet spot",
+      "heading": "En-suite tented camps and charming lodges at fair prices.",
+      "sub": "Enjoy hot showers, comfortable beds, and warm Tanzanian hospitality inside or right beside the national parks.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "En-suite tented camps & lodges",
+          "desc": "Vetted mid-range properties with great locations, dining, and scenic views."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Private 4x4 Land Cruiser",
+          "desc": "Extended-chassis safari vehicles with pop-up roofs, fridge, and charging ports."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Flexible duration & upgrades",
+          "desc": "Easily upgrade a single special night inside the Serengeti or on the Crater rim."
         }
       ]
     },
@@ -1324,7 +1478,29 @@
       "defaultInterest": "Tanzania wildlife safari"
     },
     "hubCategory": "Wildlife Safaris",
-    "shortLabel": "Mid-Range Safari"
+    "shortLabel": "Mid-Range Safari",
+    "faqItems": [
+      {
+        "question": "What kind of accommodation is included in a mid-range safari?",
+        "answer": "Comfortable en-suite tented camps and boutique lodges with full-board dining and warm hospitality."
+      },
+      {
+        "question": "Do mid-range tented camps have private bathrooms?",
+        "answer": "Yes, all mid-range camps we use feature private en-suite bathrooms with hot showers and flush toilets."
+      },
+      {
+        "question": "Can we customize the number of days?",
+        "answer": "Yes, we tailor mid-range itineraries anywhere from 3 to 10+ days."
+      },
+      {
+        "question": "Is a private guide included?",
+        "answer": "Yes, our standard mid-range packages are private to your group with a dedicated driver-guide."
+      },
+      {
+        "question": "When should we book mid-range lodges?",
+        "answer": "Popular mid-range camps inside Serengeti fill up 4–6 months ahead for peak season."
+      }
+    ]
   },
   {
     "slug": "safari-zanzibar",
@@ -1384,96 +1560,96 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Bush & beach combinations",
+      "heading": "2026/2027 – Tanzania Safari & Zanzibar Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "alt": "Zanzibar white sand beach",
+          "title": "6 Days – Tarangire, Ngorongoro & Zanzibar",
+          "category": "Safari + Zanzibar",
+          "price": "$2,690",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
-            },
-            {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Tarangire, Ngorongoro Crater, Zanzibar Coast"
             },
             {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
+              "label": "End",
+              "value": "Zanzibar International Airport"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Serengeti wildlife to ocean",
+          "title": "8 Days – Serengeti Safari & Nungwi Beach",
+          "category": "Safari + Zanzibar",
+          "price": "$3,450",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Central Serengeti, Ngorongoro, Nungwi (Zanzibar)"
             },
             {
-              "label": "END",
+              "label": "End",
+              "value": "Zanzibar International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
+          "alt": "Ultimate Tanzania bush and island",
+          "title": "10 Days – Ultimate Safari & Zanzibar Escape",
+          "category": "Safari + Zanzibar",
+          "price": "$4,320",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Tarangire, Serengeti, Ngorongoro, Stone Town & Paje"
+            },
+            {
+              "label": "End",
+              "value": "Zanzibar International Airport"
             }
           ]
         }
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Two worlds in one trip",
+      "heading": "Seamless northern safari followed by Indian Ocean relaxation.",
+      "sub": "We coordinate every domestic flight, Stone Town transfer, and beachfront resort so your transition from savannah to sea is effortless.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Direct bush-to-beach flights",
+          "desc": "Fly straight from Arusha or Serengeti airstrips to Zanzibar International Airport."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Curated Zanzibar coasts",
+          "desc": "Choose lively Nungwi/Kendwa in the north or tranquil boutique resorts in Paje and Jambiani."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Stone Town & spice tours",
+          "desc": "Add guided heritage walks, dhow sunset cruises, or Mnemba snorkeling."
         }
       ]
     },
@@ -1490,7 +1666,29 @@
       "defaultInterest": "Safari + Zanzibar"
     },
     "hubCategory": "Kilimanjaro & Zanzibar",
-    "shortLabel": "Safari & Zanzibar"
+    "shortLabel": "Safari & Zanzibar",
+    "faqItems": [
+      {
+        "question": "How do you travel from the Serengeti to Zanzibar?",
+        "answer": "Direct light-aircraft flights depart daily from Serengeti airstrips to Zanzibar, taking around 1.5 to 2 hours."
+      },
+      {
+        "question": "Which Zanzibar beach area is best?",
+        "answer": "Nungwi and Kendwa have minimal tidal variation for all-day swimming, while Paje and Matemwe offer quiet boutique vibes."
+      },
+      {
+        "question": "How many days should we spend in Zanzibar?",
+        "answer": "Most travellers spend 3 to 5 nights on the beach after a 4- to 6-day wildlife safari."
+      },
+      {
+        "question": "Are internal flights included in the package?",
+        "answer": "We include the Arusha/Serengeti to Zanzibar flight in your consolidated proposal."
+      },
+      {
+        "question": "Can we start in Zanzibar and do the safari second?",
+        "answer": "Yes, though most guests prefer safari first and beach second to unwind after early game drives."
+      }
+    ]
   },
   {
     "slug": "serengeti-luxury-safari",
@@ -1549,71 +1747,71 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "Serengeti Luxury Safari Journeys",
+      "kicker": "Exclusive Serengeti stays",
+      "heading": "2026/2027 – Serengeti Luxury Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
-              "value": "Zanzibar International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Central Serengeti"
-            },
-            {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
-              "value": "Kilimanjaro International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
-            },
-            {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
-            }
-          ]
-        },
-        {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Serengeti luxury tented camp",
+          "title": "4 Days – Serengeti Fly-In Luxury Camp",
+          "category": "Serengeti Luxury",
+          "price": "$4,190",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Central Serengeti Private Reserve"
             },
             {
-              "label": "END",
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Private Serengeti big cat tracking",
+          "title": "5 Days – Private Serengeti & Crater Luxury",
+          "category": "Serengeti Luxury",
+          "price": "$5,450",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Central Serengeti, Ngorongoro Crater Rim"
+            },
+            {
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "alt": "Exclusive Serengeti conservancies",
+          "title": "7 Days – Exclusive Serengeti Fly-In Safari",
+          "category": "Serengeti Luxury",
+          "price": "$7,290",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Northern & Central Serengeti, Ngorongoro"
+            },
+            {
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
@@ -1621,24 +1819,24 @@
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A luxury Serengeti safari, planned with local insight.",
-      "sub": "Our Arusha-based team helps you compare Serengeti regions, luxury camps and private safari options, with a clear proposal before you decide.",
+      "kicker": "Unrivalled Serengeti access",
+      "heading": "Luxury canvas suites in the heart of the Serengeti.",
+      "sub": "Private guides, fly-in convenience, and refined camps positioned away from crowded circuits.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Prime Serengeti camp locations",
+          "desc": "Stay in Seronera, Grumeti, or Kogatende near year-round big cats and migration corridors."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Fly-in time savings",
+          "desc": "Land directly on Serengeti airstrips and start your first game drive within minutes."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Bespoke private guiding",
+          "desc": "Full-day private drives with gourmet picnic hampers and sunset sundowners."
         }
       ]
     },
@@ -1655,7 +1853,29 @@
       "defaultInterest": ""
     },
     "hubCategory": "Luxury & Honeymoon",
-    "shortLabel": "Serengeti Luxury"
+    "shortLabel": "Serengeti Luxury",
+    "faqItems": [
+      {
+        "question": "Which Serengeti region is best for a luxury safari?",
+        "answer": "Central Serengeti offers year-round big cats, while Northern Serengeti (Jul–Oct) and Ndutu (Jan–Mar) are best for the Great Migration."
+      },
+      {
+        "question": "Are private game-drive vehicles standard?",
+        "answer": "Yes, our Serengeti luxury packages include private 4x4 vehicles and dedicated guides."
+      },
+      {
+        "question": "What is the luggage limit on Serengeti bush flights?",
+        "answer": "Scheduled light-aircraft flights typically allow 15 kg (33 lbs) per person in soft-sided bags."
+      },
+      {
+        "question": "Can we book a hot air balloon flight?",
+        "answer": "Yes, sunrise balloon safaris can be arranged directly from your camp."
+      },
+      {
+        "question": "Are park fees and conservation levies included?",
+        "answer": "Yes, all Serengeti park fees and camp concession fees are included in your quote."
+      }
+    ]
   },
   {
     "slug": "serengeti-safari",
@@ -1715,71 +1935,71 @@
       ]
     },
     "packagesSection": {
-      "kicker": "Start exploring",
-      "heading": "2026/2027 – Tanzania Safari Packages",
+      "kicker": "Serengeti itineraries",
+      "heading": "2026/2027 – Serengeti Safari Packages",
       "cards": [
         {
           "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Hippo in African river",
-          "title": "3 Days – Serengeti Fly-In Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,741",
+          "alt": "Hippos in Serengeti river",
+          "title": "3 Days – Serengeti Fly-In Express Safari",
+          "category": "Serengeti Safari",
+          "price": "$2,490",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
-              "value": "Zanzibar International Airport"
+              "label": "Start",
+              "value": "Zanzibar or Arusha"
             },
             {
-              "label": "YOU VISIT",
+              "label": "You visit",
               "value": "Central Serengeti"
             },
             {
-              "label": "END",
-              "value": "Zanzibar International Airport"
-            }
-          ]
-        },
-        {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "East African lake and landscape",
-          "title": "4 Days – Tarangire & Ngorongoro Crater Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$1,996",
-          "per": "PER PERSON · USD",
-          "route": [
-            {
-              "label": "START",
-              "value": "Kilimanjaro International Airport"
-            },
-            {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Ngorongoro Crater"
-            },
-            {
-              "label": "END",
-              "value": "Kilimanjaro International Airport"
+              "label": "End",
+              "value": "Zanzibar or Arusha"
             }
           ]
         },
         {
           "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
-          "alt": "Elephants on Tanzania savannah",
-          "title": "5 Days – Tanzania Highlights Safari",
-          "category": "TANZANIA SAFARI",
-          "price": "$2,534",
+          "alt": "Lions and savannah in Serengeti",
+          "title": "4 Days – Central Serengeti & Ngorongoro",
+          "category": "Serengeti Safari",
+          "price": "$2,120",
           "per": "PER PERSON · USD",
           "route": [
             {
-              "label": "START",
+              "label": "Start",
               "value": "Kilimanjaro International Airport"
             },
             {
-              "label": "YOU VISIT",
-              "value": "Arusha, Tarangire, Central Serengeti, Ngorongoro Crater"
+              "label": "You visit",
+              "value": "Central Serengeti, Ngorongoro Crater"
             },
             {
-              "label": "END",
+              "label": "End",
+              "value": "Kilimanjaro International Airport"
+            }
+          ]
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "alt": "Big cats in Serengeti plains",
+          "title": "6 Days – Deep Serengeti & Northern Plains",
+          "category": "Serengeti Safari",
+          "price": "$2,980",
+          "per": "PER PERSON · USD",
+          "route": [
+            {
+              "label": "Start",
+              "value": "Kilimanjaro International Airport"
+            },
+            {
+              "label": "You visit",
+              "value": "Tarangire, Central & Northern Serengeti, Ngorongoro"
+            },
+            {
+              "label": "End",
               "value": "Kilimanjaro International Airport"
             }
           ]
@@ -1787,24 +2007,24 @@
       ]
     },
     "whySection": {
-      "kicker": "Why travel with ASILI",
-      "heading": "A Tanzania safari, planned with local insight.",
-      "sub": "We are a Tanzania-based safari team in Arusha. We listen to what matters to you, help you choose the right route and explain the details before you decide.",
+      "kicker": "Serengeti specialists",
+      "heading": "More time on the Serengeti plains, less time in transit.",
+      "sub": "Whether you fly in for 3 days or explore on a 6-day overland circuit, we position you inside the park for dawn and dusk wildlife.",
       "benefits": [
         {
           "num": "01",
-          "title": "Local destination knowledge",
-          "desc": "Plan your journey with a team based close to Tanzania’s northern safari circuit."
+          "title": "Stay inside the Serengeti",
+          "desc": "Sleep in central or seasonal camps so you are on the plains at first light."
         },
         {
           "num": "02",
-          "title": "Itineraries shaped around you",
-          "desc": "Discuss your dates, interests, travel pace and preferred accommodation style."
+          "title": "Fly-in or drive-in options",
+          "desc": "Choose scenic overland routes via Ngorongoro or quick bush flights from Zanzibar/Arusha."
         },
         {
           "num": "03",
-          "title": "Clear trip information",
-          "desc": "Review the itinerary, price, inclusions and exclusions before confirming."
+          "title": "Year-round big cat sightings",
+          "desc": "Seronera's river valleys host lions, leopards, and cheetahs in every month."
         }
       ]
     },
@@ -1821,6 +2041,28 @@
       "defaultInterest": "Tanzania wildlife safari"
     },
     "hubCategory": "Wildlife Safaris",
-    "shortLabel": "Serengeti Safari"
+    "shortLabel": "Serengeti Safari",
+    "faqItems": [
+      {
+        "question": "How many days do I need in the Serengeti?",
+        "answer": "At least 2 to 3 full nights in the Serengeti lets you explore multiple valleys without rushing."
+      },
+      {
+        "question": "Can I fly directly from Zanzibar to the Serengeti?",
+        "answer": "Yes. Daily morning flights connect Zanzibar directly to Seronera and other Serengeti airstrips."
+      },
+      {
+        "question": "What wildlife can we see year-round?",
+        "answer": "Lions, leopards, cheetahs, elephants, giraffes, hippos, and resident plains game are present all year."
+      },
+      {
+        "question": "Is Serengeti better combined with Ngorongoro Crater?",
+        "answer": "Yes, pairing Serengeti with Ngorongoro Crater creates the classic northern Tanzania wildlife combination."
+      },
+      {
+        "question": "Can I choose between tented camps and lodges?",
+        "answer": "Yes, we offer budget, mid-range, and luxury tented camps and lodges inside the park."
+      }
+    ]
   }
 ]

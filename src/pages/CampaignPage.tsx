@@ -93,6 +93,8 @@ export function CampaignPage() {
     document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const faqs = data.faqItems ?? FAQ_ITEMS;
+
   return (
     <Layout campaignLabel={data.shortLabel}>
       <section
@@ -334,7 +336,7 @@ export function CampaignPage() {
             </a>
           </div>
           <div>
-            {FAQ_ITEMS.map((faq, idx) => {
+            {faqs.map((faq, idx) => {
               const isOpen = openFaqIdx === idx;
               return (
                 <div className="faq-item" key={faq.question}>
