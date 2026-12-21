@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import asiliLogo from '../assets/asili-logo.png';
 import { CAMPAIGNS } from '../data/campaigns';
-import { buildWhatsAppUrl } from '../data/shared';
+import { WHATSAPP_DISPLAY, buildWhatsAppUrl } from '../data/shared';
 import { ArrowRightIcon, CloseIcon, WhatsAppIcon } from './Icons';
 
 interface LayoutProps {
@@ -202,7 +202,7 @@ export function Layout({ children, isHub = false, campaignLabel }: LayoutProps) 
         </div>
 
         <div className="wrap footer-bottom">
-          <span>© {year} ASILI Tanzania Safaris · Arusha, Tanzania</span>
+          <span>© {year} ASILI Tanzania Safaris · Arusha, Tanzania · WhatsApp {WHATSAPP_DISPLAY}</span>
           <span>Guide prices shown per person · Final quotes confirmed on enquiry</span>
         </div>
       </footer>

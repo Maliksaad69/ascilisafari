@@ -1,6 +1,7 @@
 import type { FaqItem, StepItem, TrustItem } from '../types/campaign';
 
-export const WHATSAPP_NUMBER = '255XXXXXXXXX';
+export const WHATSAPP_NUMBER = '255767140150';
+export const WHATSAPP_DISPLAY = '+255 767 140 150';
 
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
