@@ -4,7 +4,7 @@ import {
   TRAVELLER_OPTIONS,
   buildWhatsAppUrl,
 } from '../data/shared';
-import { ArrowRightIcon } from './Icons';
+import { ArrowRightIcon, WhatsAppIcon } from './Icons';
 
 interface EnquiryFormProps {
   defaultInterest?: string;
@@ -218,12 +218,19 @@ export function EnquiryForm({
           </button>
 
           <a
-            className="form-whatsapp"
+            className="form-whatsapp-cta"
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
           >
-            Prefer WhatsApp? Chat with our team
+            <span className="form-whatsapp-icon">
+              <WhatsAppIcon width={22} height={22} />
+            </span>
+            <span className="form-whatsapp-copy">
+              <strong>Prefer WhatsApp? Chat with our team</strong>
+              <small>Quick answers on routes, dates &amp; pricing</small>
+            </span>
+            <ArrowRightIcon className="form-whatsapp-arrow" />
           </a>
 
           <p className="form-note" id="formNote">
