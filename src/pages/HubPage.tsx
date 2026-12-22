@@ -80,9 +80,9 @@ export function HubPage() {
         secondaryCtaHref="#enquiry"
         signature={['Serengeti', 'Ngorongoro', 'Kilimanjaro', 'Zanzibar']}
         points={['Local Arusha-based team', 'Tailor-made itineraries', 'Safari, mountain & beach']}
-        imageUrl="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=86"
-        imageAlt="Elephants crossing the Tanzania savannah at sunset"
-        imagePosition="center 48%"
+        imageUrl="/images/asili-car-lions.jpg"
+        imageAlt="I LOVE ASILI safari Land Cruiser watching lions in Tanzania"
+        imagePosition="center 55%"
         badge="Plan by experience"
         stats={[
           { label: 'Dedicated routes', value: `${CAMPAIGNS.length} pages` },

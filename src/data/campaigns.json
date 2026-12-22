@@ -4,7 +4,7 @@
     "title": "Affordable Tanzania Safari Packages | ASILI Safari",
     "description": "Explore affordable Tanzania safari packages with practical accommodation options and local planning from ASILI in Arusha.",
     "canonical": "https://asilisafari.com/budget-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/asili-cruiser-wide.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Discover Tanzania, <em>within reach.</em>",
     "heroP": "Plan an affordable Tanzania wildlife safari with clear itinerary options. Tell us your travel dates and group size for a personalised quotation.",
@@ -25,32 +25,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -61,7 +61,7 @@
       "heading": "2026/2027 – Budget Tanzania Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/zebra-portrait.jpg",
           "alt": "Elephants in Tarangire National Park",
           "title": "3 Days – Tarangire & Ngorongoro Budget Safari",
           "category": "Budget Safari",
@@ -83,7 +83,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/wildebeest.jpg",
           "alt": "Lake Manyara and Rift Valley landscape",
           "title": "4 Days – Serengeti & Ngorongoro Camping Safari",
           "category": "Budget Safari",
@@ -105,7 +105,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-car-lions.jpg",
           "alt": "Wildlife on the Serengeti plains",
           "title": "5 Days – Northern Circuit Budget Safari",
           "category": "Budget Safari",
@@ -187,7 +187,7 @@
       }
     ],
     "heroVariant": "compact-conversion",
-    "heroPosition": "center 52%",
+    "heroPosition": "center 55%",
     "heroBadge": "Value Northern Circuit",
     "heroStats": [
       {
@@ -209,7 +209,7 @@
     "title": "Climbing Kilimanjaro Tanzania | ASILI Safari",
     "description": "Climb Mount Kilimanjaro in Tanzania with a locally based team. Explore Machame, Lemosho, Marangu and other route options, then request a personalised trekking plan.",
     "canonical": "https://asilisafari.com/climbing-kilimanjaro-tanzania/",
-    "heroBg": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/kilimanjaro-lemosho.jpg",
     "heroEyebrow": "Kilimanjaro trekking with a local Tanzania team",
     "heroH1Html": "Climb <em>Kilimanjaro, Tanzania.</em>",
     "heroP": "Reach for the roof of Africa with a guided Mount Kilimanjaro trek. Compare routes, choose your trek duration and tell us when you would like to climb.",
@@ -229,32 +229,32 @@
       "sub": "From rainforest trails to alpine desert and Uhuru Peak, each Kilimanjaro route offers a distinct rhythm and scenery.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=82",
-          "alt": "Mount Kilimanjaro summit",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp below snow-capped peak",
           "small": "7–8 days · High acclimatisation",
           "title": "Lemosho Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
-          "alt": "Machame trail",
+          "img": "/images/asili-cruiser-side.jpg",
+          "alt": "ASILI transfer vehicle to Machame gate",
           "small": "6–7 days · Scenic ridge",
           "title": "Machame Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
-          "alt": "Alpine plateau",
+          "img": "/images/crane.jpg",
+          "alt": "Highland birdlife on Kilimanjaro slopes",
           "small": "5–6 days · Hut accommodation",
           "title": "Marangu Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
-          "alt": "Rongai northern approach",
+          "img": "/images/wildebeest.jpg",
+          "alt": "Northern Tanzania wildlife approach",
           "small": "6–7 days · Quiet northern trail",
           "title": "Rongai Route"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
-          "alt": "Post-climb Zanzibar recovery",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Post-climb Zanzibar beach recovery",
           "small": "Optional beach extension",
           "title": "Zanzibar Recovery"
         }
@@ -265,7 +265,7 @@
       "heading": "2026/2027 – Kilimanjaro Climbing Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/kilimanjaro-lemosho.jpg",
           "alt": "Mount Kilimanjaro peak",
           "title": "6 Days – Marangu Route Hut Climb",
           "category": "Kilimanjaro Climb",
@@ -287,7 +287,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-cruiser-wide.jpg",
           "alt": "Kilimanjaro Machame trail",
           "title": "7 Days – Machame Route Whiskey Trail",
           "category": "Kilimanjaro Climb",
@@ -309,7 +309,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/kilimanjaro-lemosho.jpg",
           "alt": "Lemosho plateau trek",
           "title": "8 Days – Lemosho Route Scenic Acclimatisation",
           "category": "Kilimanjaro Climb",
@@ -391,7 +391,7 @@
       }
     ],
     "heroVariant": "split-showcase",
-    "heroPosition": "center 40%",
+    "heroPosition": "center 42%",
     "heroBadge": "Uhuru Peak · 5,895 m",
     "heroStats": [
       {
@@ -413,7 +413,7 @@
     "title": "Tanzania Family Safari Packages | ASILI Safari",
     "description": "Plan a Tanzania family safari with an itinerary shaped around your family, travel dates, interests and preferred accommodation.",
     "canonical": "https://asilisafari.com/family-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/zebra-family.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Make memories on a <em>family safari.</em>",
     "heroP": "Discover Tanzania together. Our local team can help plan a family-friendly safari with wildlife experiences, comfortable stays and a pace that suits your trip.",
@@ -434,32 +434,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -470,7 +470,7 @@
       "heading": "2026/2027 – Tanzania Family Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/zebra-family.jpg",
           "alt": "Giraffes on the savannah",
           "title": "4 Days – Tarangire & Ngorongoro Family Safari",
           "category": "Family Safari",
@@ -492,7 +492,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-car-lions.jpg",
           "alt": "Family wildlife viewing in Serengeti",
           "title": "6 Days – Serengeti & Crater Family Adventure",
           "category": "Family Safari",
@@ -514,7 +514,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
           "alt": "Zanzibar family beach",
           "title": "8 Days – Wildlife Safari & Zanzibar Family Holiday",
           "category": "Family Safari",
@@ -596,7 +596,7 @@
       }
     ],
     "heroVariant": "split-showcase",
-    "heroPosition": "center 30%",
+    "heroPosition": "center 28%",
     "heroBadge": "Private Family 4x4",
     "heroStats": [
       {
@@ -618,7 +618,7 @@
     "title": "Great Migration Safaris Tanzania | ASILI Safari",
     "description": "Plan a Tanzania Great Migration safari with ASILI. Explore Serengeti migration experiences and request an itinerary based on your travel dates.",
     "canonical": "https://asilisafari.com/great-migration-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/wildebeest.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Follow the <em>Great Migration.</em>",
     "heroP": "Plan a journey around the Great Wildebeest Migration in Tanzania. Tell us when you are travelling and we’ll help discuss suitable Serengeti areas and safari options.",
@@ -639,32 +639,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -675,7 +675,7 @@
       "heading": "2026/2027 – Great Migration Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/wildebeest.jpg",
           "alt": "Wildebeest migration herds",
           "title": "5 Days – Ndutu Calving Season Migration Safari",
           "category": "Great Migration",
@@ -697,7 +697,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-acacia.jpg",
           "alt": "Predators following the herds",
           "title": "6 Days – Mara River Crossing Migration Safari",
           "category": "Great Migration",
@@ -719,7 +719,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/flamingos.jpg",
           "alt": "Ngorongoro and Serengeti plains",
           "title": "7 Days – Great Migration & Ngorongoro Crater",
           "category": "Great Migration",
@@ -801,7 +801,7 @@
       }
     ],
     "heroVariant": "editorial",
-    "heroPosition": "center 35%",
+    "heroPosition": "center 38%",
     "heroBadge": "Year-round herd tracking",
     "heroStats": [
       {
@@ -823,7 +823,7 @@
     "title": "Tanzania Group Joining Safaris | ASILI Safari",
     "description": "Join a Tanzania group safari with ASILI. Ask about available dates, group size and shared safari options for your journey.",
     "canonical": "https://asilisafari.com/group-joining-safaris/",
-    "heroBg": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/asili-fleet.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Share the adventure. <em>Join a safari.</em>",
     "heroP": "Discover Tanzania on a group-joining safari. Tell us your preferred dates and group size so we can discuss suitable shared-trip options and availability.",
@@ -844,32 +844,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -880,7 +880,7 @@
       "heading": "2026/2027 – Tanzania Group Joining Safaris",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-fleet.jpg",
           "alt": "Group safari vehicle in Tarangire",
           "title": "3 Days – Group Joining Tarangire & Crater",
           "category": "Group Joining",
@@ -902,7 +902,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-cruiser-side.jpg",
           "alt": "Serengeti plains game drive",
           "title": "4 Days – Small Group Serengeti & Ngorongoro",
           "category": "Group Joining",
@@ -924,7 +924,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-car-lions.jpg",
           "alt": "Ngorongoro Crater rim",
           "title": "6 Days – Northern Circuit Group Safari",
           "category": "Group Joining",
@@ -1006,7 +1006,7 @@
       }
     ],
     "heroVariant": "compact-conversion",
-    "heroPosition": "center 55%",
+    "heroPosition": "center 52%",
     "heroBadge": "Small-group departures",
     "heroStats": [
       {
@@ -1028,7 +1028,7 @@
     "title": "Tanzania Honeymoon Safari Packages | ASILI Safari",
     "description": "Celebrate with a Tanzania honeymoon safari. Explore romantic wildlife journeys and optional Zanzibar beach stays with ASILI.",
     "canonical": "https://asilisafari.com/honeymoon-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/asili-couple.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Your <em>honeymoon in Tanzania.</em>",
     "heroP": "Celebrate your journey with a memorable Tanzania safari, with the option to add time on Zanzibar’s Indian Ocean beaches. Let us help shape your trip.",
@@ -1049,32 +1049,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -1085,7 +1085,7 @@
       "heading": "2026/2027 – Tanzania Honeymoon Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-pride.jpg",
           "alt": "Private Serengeti sundowner",
           "title": "6 Days – Romantic Serengeti & Crater Honeymoon",
           "category": "Honeymoon Safari",
@@ -1107,7 +1107,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
           "alt": "Zanzibar turquoise lagoon",
           "title": "8 Days – Luxury Bush & Zanzibar Honeymoon",
           "category": "Honeymoon Safari",
@@ -1129,7 +1129,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-couple.jpg",
           "alt": "Intimate tented camp in Serengeti",
           "title": "10 Days – Private Tanzania Honeymoon Escape",
           "category": "Honeymoon Safari",
@@ -1211,7 +1211,7 @@
       }
     ],
     "heroVariant": "centered-cinema",
-    "heroPosition": "center 55%",
+    "heroPosition": "center 30%",
     "heroBadge": "Private bush & beach",
     "heroStats": [
       {
@@ -1233,7 +1233,7 @@
     "title": "Luxury Tanzania Safari Packages | ASILI Safari",
     "description": "Discover luxury Tanzania safari packages with carefully selected camps, private guiding and personalised itinerary planning by ASILI.",
     "canonical": "https://asilisafari.com/luxury-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/asili-fleet-doors.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Experience <em>Luxury in the Wild.</em>",
     "heroP": "Enjoy a thoughtfully planned Tanzania safari with comfortable camps, memorable wildlife experiences and personal support from our local team.",
@@ -1254,32 +1254,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -1290,7 +1290,7 @@
       "heading": "2026/2027 – Luxury Tanzania Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/flamingos.jpg",
           "alt": "Ngorongoro crater luxury view",
           "title": "4 Days – Luxury Tarangire & Ngorongoro Escarpment",
           "category": "Luxury Safari",
@@ -1312,7 +1312,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-pride.jpg",
           "alt": "Luxury tented suite in Serengeti",
           "title": "6 Days – Private Serengeti & Crater Luxury Safari",
           "category": "Luxury Safari",
@@ -1334,7 +1334,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
           "alt": "Private fly-in safari and coast",
           "title": "8 Days – Signature Tanzania Fly-In Luxury",
           "category": "Luxury Safari",
@@ -1416,7 +1416,7 @@
       }
     ],
     "heroVariant": "centered-cinema",
-    "heroPosition": "center 45%",
+    "heroPosition": "center 50%",
     "heroBadge": "Curated luxury collection",
     "heroStats": [
       {
@@ -1438,7 +1438,7 @@
     "title": "Mid-Range Tanzania Safari Packages | ASILI Safari",
     "description": "Find mid-range Tanzania safari packages combining comfortable accommodation, wildlife experiences and personalised planning with ASILI.",
     "canonical": "https://asilisafari.com/mid-range-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/asili-cruiser-side.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "A safari with <em>the right balance.</em>",
     "heroP": "Explore Tanzania with a comfortable mid-range safari. Share your dates, group size and preferred destinations and we’ll prepare a suitable itinerary.",
@@ -1459,32 +1459,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -1495,7 +1495,7 @@
       "heading": "2026/2027 – Mid-Range Tanzania Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/crane.jpg",
           "alt": "Mid-range lodge overlooking Tarangire",
           "title": "4 Days – Mid-Range Tarangire & Ngorongoro",
           "category": "Mid-Range Safari",
@@ -1517,7 +1517,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-car-lions.jpg",
           "alt": "Tented camp in Central Serengeti",
           "title": "5 Days – Serengeti & Crater Lodge Safari",
           "category": "Mid-Range Safari",
@@ -1539,7 +1539,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/zebra-portrait.jpg",
           "alt": "Northern circuit wildlife",
           "title": "7 Days – Classic Northern Circuit Mid-Range",
           "category": "Mid-Range Safari",
@@ -1621,7 +1621,7 @@
       }
     ],
     "heroVariant": "compact-conversion",
-    "heroPosition": "center 45%",
+    "heroPosition": "center 52%",
     "heroBadge": "Comfort & value balanced",
     "heroStats": [
       {
@@ -1643,7 +1643,7 @@
     "title": "Tanzania Safari and Zanzibar Packages | ASILI Safari",
     "description": "Combine a Tanzania wildlife safari with a Zanzibar beach holiday. Ask ASILI to plan your safari and island extension in one journey.",
     "canonical": "https://asilisafari.com/safari-zanzibar/",
-    "heroBg": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Safari by day. <em>Zanzibar by the sea.</em>",
     "heroP": "Combine unforgettable wildlife experiences in Tanzania with time to unwind on Zanzibar. Tell us your dates and we’ll help plan both parts of your holiday.",
@@ -1664,32 +1664,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -1700,7 +1700,7 @@
       "heading": "2026/2027 – Tanzania Safari & Zanzibar Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=900&q=82",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
           "alt": "Zanzibar white sand beach",
           "title": "6 Days – Tarangire, Ngorongoro & Zanzibar",
           "category": "Safari + Zanzibar",
@@ -1722,7 +1722,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-car-lions.jpg",
           "alt": "Serengeti wildlife to ocean",
           "title": "8 Days – Serengeti Safari & Nungwi Beach",
           "category": "Safari + Zanzibar",
@@ -1744,7 +1744,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/flamingos.jpg",
           "alt": "Ultimate Tanzania bush and island",
           "title": "10 Days – Ultimate Safari & Zanzibar Escape",
           "category": "Safari + Zanzibar",
@@ -1826,7 +1826,7 @@
       }
     ],
     "heroVariant": "split-showcase",
-    "heroPosition": "center 60%",
+    "heroPosition": "center 58%",
     "heroBadge": "Savannah to Indian Ocean",
     "heroStats": [
       {
@@ -1848,7 +1848,7 @@
     "title": "Serengeti Luxury Safari | Tanzania | ASILI Safari",
     "description": "Discover luxury Tanzania safari packages with carefully selected camps, private guiding and personalised itinerary planning by ASILI.",
     "canonical": "https://asilisafari.com/serengeti-luxury-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/lions-acacia.jpg",
     "heroEyebrow": "Private luxury safari · Tanzania",
     "heroH1Html": "Serengeti <em>Luxury Safari.</em>",
     "heroP": "Enjoy a thoughtfully planned Tanzania safari with comfortable camps, memorable wildlife experiences and personal support from our local team.",
@@ -1868,32 +1868,32 @@
       "sub": "Explore the Serengeti plains, choose a luxury camp that suits your travel style and enjoy a private safari planned around your dates.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -1904,7 +1904,7 @@
       "heading": "2026/2027 – Serengeti Luxury Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-acacia.jpg",
           "alt": "Serengeti luxury tented camp",
           "title": "4 Days – Serengeti Fly-In Luxury Camp",
           "category": "Serengeti Luxury",
@@ -1926,7 +1926,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-pride.jpg",
           "alt": "Private Serengeti big cat tracking",
           "title": "5 Days – Private Serengeti & Crater Luxury",
           "category": "Serengeti Luxury",
@@ -1948,7 +1948,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/asili-car-lions.jpg",
           "alt": "Exclusive Serengeti conservancies",
           "title": "7 Days – Exclusive Serengeti Fly-In Safari",
           "category": "Serengeti Luxury",
@@ -2030,7 +2030,7 @@
       }
     ],
     "heroVariant": "centered-cinema",
-    "heroPosition": "center 48%",
+    "heroPosition": "center 45%",
     "heroBadge": "Private Serengeti reserves",
     "heroStats": [
       {
@@ -2052,7 +2052,7 @@
     "title": "Serengeti Safari Tours in Tanzania | ASILI Safari",
     "description": "Explore Serengeti safari tours with a local Tanzania team. Plan private wildlife drives, choose your travel dates and request a tailored Serengeti safari quote.",
     "canonical": "https://asilisafari.com/serengeti-safari/",
-    "heroBg": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2200&q=86",
+    "heroBg": "/images/lions-pride.jpg",
     "heroEyebrow": "Your Tanzania journey starts here",
     "heroH1Html": "Explore the <em>Serengeti.</em>",
     "heroP": "Discover the Serengeti with a local Tanzania safari team. Experience its wide-open plains, remarkable wildlife and unforgettable game drives. Tell us your dates and group size and we’ll help plan your journey.",
@@ -2073,32 +2073,32 @@
       "sub": "Big wildlife, dramatic landscapes, mountain adventures and Indian Ocean beaches. Choose one experience or combine several in one trip.",
       "items": [
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85",
-          "alt": "Tanzania safari landscape",
+          "img": "/images/asili-car-lions.jpg",
+          "alt": "ASILI Land Cruiser watching lions in the Serengeti",
           "small": "Wildlife & Great Migration",
           "title": "Serengeti"
         },
         {
-          "img": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=82",
-          "alt": "African wildlife",
+          "img": "/images/flamingos.jpg",
+          "alt": "Flamingos at Ngorongoro crater lake",
           "small": "Wildlife in a volcanic caldera",
           "title": "Ngorongoro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=800&q=82",
-          "alt": "African savannah",
+          "img": "/images/zebra-family.jpg",
+          "alt": "Zebra mother and foal on Tanzania plains",
           "small": "Elephants & baobabs",
           "title": "Tarangire"
         },
         {
-          "img": "https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=800&q=82",
-          "alt": "Mount Kilimanjaro",
+          "img": "/images/kilimanjaro-lemosho.jpg",
+          "alt": "Lemosho route camp at Mount Kilimanjaro",
           "small": "Mountain adventure",
           "title": "Kilimanjaro"
         },
         {
-          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=800&q=82",
-          "alt": "Tropical beach",
+          "img": "https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=1600&q=84",
+          "alt": "Zanzibar Indian Ocean beach",
           "small": "Indian Ocean escape",
           "title": "Zanzibar"
         }
@@ -2109,7 +2109,7 @@
       "heading": "2026/2027 – Serengeti Safari Packages",
       "cards": [
         {
-          "img": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-pride.jpg",
           "alt": "Hippos in Serengeti river",
           "title": "3 Days – Serengeti Fly-In Express Safari",
           "category": "Serengeti Safari",
@@ -2131,7 +2131,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/wildebeest.jpg",
           "alt": "Lions and savannah in Serengeti",
           "title": "4 Days – Central Serengeti & Ngorongoro",
           "category": "Serengeti Safari",
@@ -2153,7 +2153,7 @@
           ]
         },
         {
-          "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=82",
+          "img": "/images/lions-acacia.jpg",
           "alt": "Big cats in Serengeti plains",
           "title": "6 Days – Deep Serengeti & Northern Plains",
           "category": "Serengeti Safari",
@@ -2235,7 +2235,7 @@
       }
     ],
     "heroVariant": "editorial",
-    "heroPosition": "center 50%",
+    "heroPosition": "center 45%",
     "heroBadge": "Seronera & Northern Plains",
     "heroStats": [
       {
